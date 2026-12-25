@@ -261,3 +261,25 @@ Repos checked to exist on 2026-12-25. Commit = the version seen that day. Not se
 - https://github.com/nateherkai/herk-edit-kit : editing style kit. Overlaps HyperFrames; do not install both. Mentions many paid API keys.
 - https://github.com/Leonxlnx/earshot : sound effects. Optional Gemini upload needs consent.
 - https://github.com/Vibha-Ramprakash/claude-video-effects : NON-COMMERCIAL licence only.
+
+## Students and teachers
+- https://github.com/GarethManning/claude-education-skills (commit `17b648edd3aeab085f3cae80c5c0d769b71cf7c1`): Lesson planning and learning-science methods. Warning: CC BY-SA 4.0.
+- https://github.com/Imbad0202/academic-research-skills (commit `ad71031f8f5095a07526de73c65ce26b6b468c2b`): Research, paper writing and review. Follow your institution's AI rules.. Warning: NON-COMMERCIAL licence (CC BY-NC 4.0).
+
+## Developers
+- https://github.com/github/awesome-copilot (commit `72b50b3a8e3730d0d4f715cb8202740894414f74`): Skills and instructions for GitHub Copilot.
+- https://github.com/google-gemini/gemini-skills (commit `f4f25e3c8b55af599231b0a00f97dfd56d031cb2`): Gemini API and SDK work. Warning: Gemini.
+- https://github.com/gemini-cli-extensions/workspace (commit `089927ead01433f38c65c12cdcd2ed9a18165277`): Google Workspace from Gemini CLI. Warning: Needs Google account access; review permissions.
+- https://github.com/PatrickJS/awesome-cursorrules (commit `b044f956f021b6e8877f16781bcfc466a6a120e9`): Rule files for Cursor (not SKILL.md).
+- https://github.com/addyosmani/agent-skills (commit `702dac3bb2282d8c88c003acb15070e21331cd08`): Engineering workflows.
+- https://github.com/wshobson/agents (commit `6bd882757248cbe78282d8625b61fec169bf3045`): Agents and skills collection. Warning: Install single items.
+- https://github.com/anthropics/claude-plugins-official (commit `c9308d8f85c0dd11919e9c9620743e5246980241`): Claude Code plugin directory. Warning: Check each plugin.
+- https://github.com/makenotion/claude-code-notion-plugin (commit `b843b2850319cfa1ce03a7e1d4743448cd80e4e2`): Notion work. Warning: Needs Notion access.
+- https://github.com/apify/agent-skills (commit `64aa987a6c6d1609a09aa6ed717c5ba8687e1392`): Web data collection. Warning: Paid service; respect site terms and privacy.
+
+## File tools (tools, not skills)
+- https://github.com/microsoft/markitdown (commit `3ad018d01cdd2227f8e0942c18b199df547503b5`): Read many formats as Markdown.
+- https://github.com/docling-project/docling (commit `078f9e9f61ea2280d8aa96be6eb82f83ed95a52e`): Parse PDF, Office and scans.
+- https://github.com/jgm/pandoc (commit `94dc4a9f4f2738d3b1bf29b2203a9aae4f6caa54`): Convert documents.
+- https://github.com/ImageMagick/ImageMagick (commit `fdc0dd980a719a347d401546044a43560a86cd15`): Edit images.
+- https://github.com/tesseract-ocr/tesseract (commit `0142c03a6f4e6cc14f3548163a598d189c3f7a6e`): OCR.

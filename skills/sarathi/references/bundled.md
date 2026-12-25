@@ -6,3 +6,7 @@
 - `real-game-builder`: Installable games end to end (combine with engine skill)
 
 Pick ONE main builder skill per task; code-guardian may be added as a checker. Permission rules in sarathi still apply.
+
+## Helpers
+- `file-formats`: any file task
+- `skill-manager`: install, update, remove, audit skills

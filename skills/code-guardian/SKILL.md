@@ -1,6 +1,6 @@
 ---
 name: code-guardian
-description: All-in-one code safety net for ANY app, website, web app, game, script, APK or ZIP. Runs a security checkup, code-error/bug review, crash analysis, and a red-team style attack and bypass simulation (role-based agents attacking the user's OWN code), then explains every finding and fixes it. Also does ads integration (AdMob/AdSense), ideas and suggestions, and security advice based on the project plan or app type. Use this skill BEFORE every coding task - writing new code, editing or improving old code, debugging, refactoring, reviewing, planning - and whenever the user mentions security, hack, vulnerability, bypass, crash, force close, ANR, bug, error, not working, .apk, .aab, .zip, ads, AdMob, AdSense, "check karo", "fix karo", "crash thay chhe", "security joiye", "app/web banavo", even if they never say "security".
+description: All-in-one code safety net for ANY app, website, web app, game, script, APK or ZIP. Runs a security checkup, code-error/bug review, crash analysis, and a red-team style attack and bypass simulation (role-based agents attacking the user's OWN code), then explains every finding and fixes it. Also does ads integration (AdMob/AdSense), ideas and suggestions, and security advice based on the project plan or app type. Use this skill BEFORE every coding task - writing new code, editing or improving old code, debugging, refactoring, reviewing, planning - and whenever the user mentions security, hack, vulnerability, bypass, crash, force close, ANR, bug, error, not working, .apk, .aab, .zip, ads, AdMob, AdSense, even if they never say "security".
 ---
 
 # Code Guardian
@@ -82,7 +82,7 @@ Follow `references/crash-analysis.md`.
 - For `.apk`/`.aab`/`.zip`: unpack, inspect, run what can run in the sandbox (build, unit tests, headless run of web code, run the entry point). Be explicit that an APK cannot be run on a device in the sandbox; use static analysis and ask for `adb logcat` if you need runtime evidence.
 
 ### Step 5 - Fix & verify
-- If the user asked to fix ("sudharo", "fix karo"), fix. Otherwise report first and **offer** to fix (default to offering, since fixes change their code).
+- If the user asked to fix (), fix. Otherwise report first and **offer** to fix (default to offering, since fixes change their code).
 - Work by priority: Critical → High → crashes → Medium → Low. Smallest safe change per finding. Keep behavior and style; do not silently remove features.
 - Back up first (`.orig` copy or a git commit). Add a regression test for each important fix. Re-run the scanners/tests/build after fixing and show **before → after**.
 - Never "fix" by weakening a check, disabling TLS/lint/tests, adding `catch {}`, or hiding the error.
