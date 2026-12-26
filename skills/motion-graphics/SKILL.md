@@ -19,6 +19,11 @@ Message, size (9:16, 16:9, 1:1), length, brand colors and font, sound preference
 5. Mix at the right times: `ffmpeg -i out.mp4 -i whoosh.wav -filter_complex "[1:a]adelay=2500:all=1[a]" -map 0:v -map "[a]" -c:v copy final.mp4`.
 6. Extract frames and inspect them before delivery.
 
+## Cinematic quality (default for reels, intros and promos)
+Use `python scripts/cinematic.py spec.json out.mp4` (copy scripts/cinematic-demo.json). It adds spring letter animation, glow gradient text, glass cards, particles, zoom transitions and a synced synthesized soundtrack. Scenes: hero, cards (up to 3 items), ring, outro. Palettes: aurora, ember, emerald. Preview with `--scale 0.4`, then render full size.
+
+Delivery bar: a hook in the first 2 seconds, sound on the file, every scene animated, frames inspected. Do not deliver a static text slide as motion graphics. For 3D, footage or brand-specific design, use HyperFrames or Remotion from the required sources.
+
 ## Scene types
 title (text, sub), lower_third (text, sub), kinetic (text), bars (text, data), counter (value, prefix, suffix, text). Themes: midnight, sunrise, paper. Gujarati, Hindi, Arabic and other complex scripts need a matching font file and Pillow with libraqm.
 

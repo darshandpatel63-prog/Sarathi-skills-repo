@@ -1,0 +1,5 @@
+{"size":[1080,1920],"palette":"aurora","scenes":[
+{"type":"hero","kicker":"INTRODUCING","title":"SARATHI","sub":"Skills for every AI agent","seconds":3.5},
+{"type":"cards","title":"One library","items":[["Create","video, documents, design"],["Verify","sources and receipts"],["Control","you give permission"]],"seconds":4.5},
+{"type":"ring","title":"Ready to use","value":57,"percent":100,"label":"skills inside","seconds":3.5},
+{"type":"outro","title":"SARATHI","button":"Read START_HERE.md","seconds":3}]}

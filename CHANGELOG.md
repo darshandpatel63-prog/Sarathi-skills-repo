@@ -1,5 +1,8 @@
 # Changelog
 
+## 3.1.0 (2026-12-26)
+- Added a cinematic motion graphics renderer with synced music and effects.
+
 ## 3.0.0 (2026-12-26)
 - Added a motion graphics renderer and sound effect generator.
 - Added a mandatory source gate, consult script and source receipts.
