@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.2.0 (2026-12-26)
+- Added HANDOVER.md and safe-skill-gate (SkillSpector).
+- Added 62 repositories from the project guide with scan status.
+
 ## 3.1.0 (2026-12-26)
 - Added a cinematic motion graphics renderer with synced music and effects.
 

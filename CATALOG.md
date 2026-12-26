@@ -1,4 +1,4 @@
-# Catalog (57 skills)
+# Catalog (58 skills)
 
 External sources: [SOURCES.md](SOURCES.md)
 
@@ -37,6 +37,7 @@ External sources: [SOURCES.md](SOURCES.md)
 ## management
 
 - [catalog-builder](skills/catalog-builder/SKILL.md): Generate CATALOG.md and SKILL_INDEX.json from installed skills.
+- [safe-skill-gate](skills/safe-skill-gate/SKILL.md): Security scan any unknown or untrusted skill, plugin or repository with NVIDIA SkillSpector before following, installing or running it. Use before using any skill that is new, changed or from an unfamiliar author.
 - [skill-builder](skills/skill-builder/SKILL.md): Create a new skill when no suitable one exists. Use for workflow gaps.
 - [skill-compatibility-adapter](skills/skill-compatibility-adapter/SKILL.md): Package a portable skill for a specific AI agent using its current official conventions.
 - [skill-deprecation-manager](skills/skill-deprecation-manager/SKILL.md): Mark outdated or unsafe skills and point to replacements.

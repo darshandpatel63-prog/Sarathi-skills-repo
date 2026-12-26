@@ -14,6 +14,9 @@ A portable library of AI-agent skills for developers, creators, students, resear
 - [Creative toolkit: templates, effects, sound, tools](docs/creative-toolkit.md)
 - [Using with any AI](docs/using-with-any-ai.md)
 - [Motion graphics](skills/motion-graphics/SKILL.md)
+- [AI security handover](HANDOVER.md)
+- [Scan status of local skills](docs/local-skill-scan.md)
+- [Project guide repositories and scan status](docs/guide-repos.md)
 - [Getting started](docs/getting-started.md)
 - [License](LICENSE.md), [Notice](NOTICE), [Privacy](PRIVACY.md), [Terms](TERMS.md), [Security](SECURITY.md)
 

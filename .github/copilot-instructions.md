@@ -1,0 +1,1 @@
+Read START_HERE.md and HANDOVER.md first and follow both. Scan unknown skills with SkillSpector and use them only if SAFE. Consult the chosen skill's required sources and end with a source receipt, or write SOURCES NOT CONSULTED.

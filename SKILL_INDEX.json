@@ -210,6 +210,13 @@
   "status": "structure-validated, behavior not tested"
  },
  {
+  "id": "safe-skill-gate",
+  "category": "management",
+  "description": "Security scan any unknown or untrusted skill, plugin or repository with NVIDIA SkillSpector before following, installing or running it. Use before using any skill that is new, changed or from an unfamiliar author.",
+  "path": "skills/safe-skill-gate/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
   "id": "sarathi",
   "category": "router-and-bundled",
   "description": "Main skill router and safe installer. Use at the start of any task to choose the right skill, ask needed questions and get permission.",

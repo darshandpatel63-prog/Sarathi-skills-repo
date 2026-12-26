@@ -2269,5 +2269,446 @@
   "commit": "62a92a0d7dc2119cb12794d8b7b585c0f3bd0366",
   "copied": false,
   "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/AThevon/genjutsu",
+  "purpose": "Interface motion and website design skills",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "49f988cbb1a81b83ce9637debc15b025e660a179",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/INSANE0777/Awwwards-mcp",
+  "purpose": "Design inspiration from Awwwards via MCP",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "3d8023ae0f813e5cb084281ff4543b212f347f2e",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/dembrandt/dembrandt",
+  "purpose": "Extract a website design system",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "bfe539f02d49ab4cd2a274600c292af39a163908",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/dembrandt/dembrandt-skills",
+  "purpose": "UX design skills",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "12b0e09ee5241a00ad42bc3b51e9235985b4b191",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/nateherkai/scroll-craft",
+  "purpose": "Scroll-driven websites",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "75d81f74e83692add18cd7a8a8e078b8a887a579",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/responsively-org/responsively-app",
+  "purpose": "Responsive design preview app",
+  "group": "Project guide",
+  "license": "AGPL",
+  "commit": "0e1459370845867769bc92912a310eacf45cff64",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/ParthJadhav/app-store-screenshots",
+  "purpose": "App store screenshot generator",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "fb99fbe0b4ef7e7d207adc069a8c5997a413e848",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+  "purpose": "Character animation starter kit in p5.js",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "0ac8bf2b31942376cb6b8c4074715595d512acd2",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/Vincentwei1021/video-shotcraft",
+  "purpose": "Video shot creation skill",
+  "group": "Project guide",
+  "license": "Apache-2.0",
+  "commit": "ab34074c46f78e9bce3ea8455203d5c684f136eb",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/haidrrrry/claude-remotion-skill",
+  "purpose": "Remotion video skill",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "bab811d1201896180fc5bca154c359434ef54c5e",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/lemomo-ai/lemo-opuscar",
+  "purpose": "Film style skills",
+  "group": "Project guide",
+  "license": "CC BY-NC",
+  "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/latent-spaces/brag",
+  "purpose": "Promo video skill",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "51a7c5adb8d8dbd766882b12aa35dd167dfa358f",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/joeseesun/opus-video-prompts",
+  "purpose": "Code-animation prompt collection",
+  "group": "Project guide",
+  "license": "see repository",
+  "commit": "7977c807781d4ba7c235247b8899a72575a30d00",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+  "purpose": "List of example videos",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "e6b86de9ec65d39bf8b48c6990d78288797cbbae",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/dmtrKovalenko/fframes",
+  "purpose": "Video creation framework",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "278376a3f4ec4af1841ca2fa7d098ded788225ca",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/patch-gg/pixelfx",
+  "purpose": "Pixel art effects",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/hugohe3/ppt-master",
+  "purpose": "Presentation generation skill",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "025c3ea605a1ba42431be3eef9210c7e81b797da",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/librosa/librosa",
+  "purpose": "Audio analysis library",
+  "group": "Project guide",
+  "license": "see repository",
+  "commit": "052e15f59e858bc32effb31323284a73314eb0c3",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/ahujasid/ableton-mcp",
+  "purpose": "Control Ableton Live",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "b13266a772236970ee9b8b7610cbaae58e11863f",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/uisato/ableton-mcp-extended",
+  "purpose": "Extended Ableton control",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "11164498a31e782ca3d3f4ac67cbb526df0166e7",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/mrdoob/three.js",
+  "purpose": "3D library",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "0fe7e6bb91025073059da5e532e569a2e0f377a0",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/pmndrs/react-postprocessing",
+  "purpose": "Post-processing effects for React 3D",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "e07ef9a890c8a202a3b20eac0249032cff4e7805",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/pmndrs/react-three-rapier",
+  "purpose": "Physics for React 3D",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "ae5c3fede5ca489fd7eaa8271e9d9c5eabc88e98",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/LucasLuchetta/GeoMeshy",
+  "purpose": "3D models from code",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "e8dbc00cc58ccf3a44dd7138e48ce168caa5fc31",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/ahujasid/blender-mcp",
+  "purpose": "Control Blender (same project as mcp-for-blender)",
+  "group": "Project guide",
+  "license": "GPL",
+  "commit": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/ahujasid/mcp-for-blender",
+  "purpose": "Control Blender",
+  "group": "Project guide",
+  "license": "GPL",
+  "commit": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/mikechambers/adb-mcp",
+  "purpose": "Control Adobe apps (proof of concept)",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "afe5d09cdbdd4cc60434dce6b3f46fdafe15a21c",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/Coding-Solo/godot-mcp",
+  "purpose": "Control the Godot editor",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "1209744fad78f3998f98c7394fd0f6ef50da5281",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/tomyud1/godot-mcp",
+  "purpose": "Godot editor access",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "2c1f30088437d9d842eb6b32069f93b979e718ec",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/Unity-Technologies/skills",
+  "purpose": "Unity workflows",
+  "group": "Project guide",
+  "license": "see repository",
+  "commit": "e1193de643289528359b5a59369f51e9ec9e2db5",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/anthropics/skills",
+  "purpose": "Anthropic example and document skills",
+  "group": "Project guide",
+  "license": "see repository",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/davila7/claude-code-templates",
+  "purpose": "Large component catalog",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/affaan-m/ECC",
+  "purpose": "Agent harness collection",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/hesreallyhim/awesome-claude-code",
+  "purpose": "Curated list",
+  "group": "Project guide",
+  "license": "CC BY-NC",
+  "commit": "5cd19583d25aff585e6d001b83d9ccef4dc5ca83",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/NVIDIA/SkillSpector",
+  "purpose": "Security scanner for agent skills",
+  "group": "Project guide",
+  "license": "Apache-2.0",
+  "commit": "c41a67a6e4a1832d0af964e4880f3f930863f602",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/modelcontextprotocol/servers",
+  "purpose": "MCP reference servers",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "aeb33c4a7f9761f1428760579209344cbb7cb997",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/apify/apify-mcp-server",
+  "purpose": "Web data tools (paid service)",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "f55e411d1496efe60e01338866b402d18da352ab",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "purpose": "Internet access tools for agents",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "af15a76c4a1debb6246e5d99cef1af0535bd56e3",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/jackwener/OpenCLI",
+  "purpose": "Turns sites into commands, can use a logged-in browser",
+  "group": "Project guide",
+  "license": "Apache-2.0",
+  "commit": "58cef043024beae4396624d38f22d8dc098c64e1",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/jfarcand/mirroir-mcp",
+  "purpose": "Controls an iPhone through macOS",
+  "group": "Project guide",
+  "license": "Apache-2.0",
+  "commit": "051cd8231f721d8e2defba9c117f135d97f87d4e",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/mksglu/context-mode",
+  "purpose": "Context window saver",
+  "group": "Project guide",
+  "license": "see repository",
+  "commit": "8733ce4b1bdbecb422049979792a51c7014f6b23",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/thedotmack/claude-mem",
+  "purpose": "Persistent memory, stores session content",
+  "group": "Project guide",
+  "license": "Apache-2.0",
+  "commit": "aef589581e7ca5b5341c6d5c0e3b3e00ab266e3e",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/open-gsd/gsd-core",
+  "purpose": "Spec-driven workflow",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "37980e4569c08d4f08e54a3e6187c053ea326340",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/Asymptote-Labs/agent-beacon",
+  "purpose": "Agent activity monitoring",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "fd5c899a8a1fb69868ba183b823c7e1395a22996",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+  "purpose": "Diagrams from repositories",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "4db68438e5b7f73cd13fad47b67537771a88ff0c",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/langbot-app/LangBot",
+  "purpose": "Chat bot platform",
+  "group": "Project guide",
+  "license": "Apache-2.0",
+  "commit": "eed3231ead0b7ad283451103c0f106c760e7db71",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/every-app/open-seo",
+  "purpose": "SEO tool",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "326d05619022b6d31d6cf99f086730af4c6767bc",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/blader/humanizer",
+  "purpose": "Rewrites AI-sounding prose; do not use to evade AI-use rules",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
+ },
+ {
+  "url": "https://github.com/petergyang/no-ai-slop",
+  "purpose": "Writing clean-up",
+  "group": "Project guide",
+  "license": "MIT",
+  "commit": "000650b156983f5159695b441477f4e63b25dc85",
+  "copied": false,
+  "review_level": "see docs/guide-repos.md"
  }
 ]

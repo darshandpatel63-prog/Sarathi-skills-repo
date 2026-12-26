@@ -372,3 +372,132 @@ Templates, effects and editing tools: see docs/creative-toolkit.md in the reposi
   Video production toolkit with skills and templates. License: MIT; last change 2026-12-25.
 - https://github.com/Razzshare102/video-skills
   Collection of video creation skills. License: see repository; last change 2026-12-23.
+
+## Project guide repositories
+
+- https://github.com/AThevon/genjutsu
+  Interface motion and website design skills.
+- https://github.com/INSANE0777/Awwwards-mcp
+  Design inspiration from Awwwards via MCP.
+- https://github.com/dembrandt/dembrandt
+  Extract a website design system.
+- https://github.com/dembrandt/dembrandt-skills
+  UX design skills.
+- https://github.com/nateherkai/scroll-craft
+  Scroll-driven websites.
+- https://github.com/responsively-org/responsively-app
+  Responsive design preview app.
+- https://github.com/ParthJadhav/app-store-screenshots
+  App store screenshot generator.
+- https://github.com/JohnHeibel/ClaudeAnimationBase
+  Character animation starter kit in p5.js.
+- https://github.com/ManimCommunity/manim
+  Explanatory math animation.
+- https://github.com/Vincentwei1021/video-shotcraft
+  Video shot creation skill.
+- https://github.com/browser-use/video-use
+  Edit videos with an agent.
+- https://github.com/heygen-com/hyperframes
+  Video from HTML.
+- https://github.com/haidrrrry/claude-remotion-skill
+  Remotion video skill.
+- https://github.com/lemomo-ai/lemo-opuscar
+  Film style skills.
+- https://github.com/latent-spaces/brag
+  Promo video skill.
+- https://github.com/joeseesun/opus-video-prompts
+  Code-animation prompt collection.
+- https://github.com/yihui-dev/awesome-opus5-5-videos
+  List of example videos.
+- https://github.com/dmtrKovalenko/fframes
+  Video creation framework.
+- https://github.com/patch-gg/pixelfx
+  Pixel art effects.
+- https://github.com/hugohe3/ppt-master
+  Presentation generation skill.
+- https://github.com/librosa/librosa
+  Audio analysis library.
+- https://github.com/ahujasid/ableton-mcp
+  Control Ableton Live.
+- https://github.com/uisato/ableton-mcp-extended
+  Extended Ableton control.
+- https://github.com/mrdoob/three.js
+  3D library.
+- https://github.com/pmndrs/react-postprocessing
+  Post-processing effects for React 3D.
+- https://github.com/pmndrs/react-three-rapier
+  Physics for React 3D.
+- https://github.com/LucasLuchetta/GeoMeshy
+  3D models from code.
+- https://github.com/ahujasid/blender-mcp
+  Control Blender (same project as mcp-for-blender).
+- https://github.com/ahujasid/mcp-for-blender
+  Control Blender.
+- https://github.com/mikechambers/adb-mcp
+  Control Adobe apps (proof of concept).
+- https://github.com/Coding-Solo/godot-mcp
+  Control the Godot editor.
+- https://github.com/tomyud1/godot-mcp
+  Godot editor access.
+- https://github.com/Unity-Technologies/skills
+  Unity workflows.
+- https://github.com/anthropics/skills
+  Anthropic example and document skills.
+- https://github.com/anthropics/claude-plugins-official
+  Claude plugin directory.
+- https://github.com/expo/skills
+  Expo mobile apps.
+- https://github.com/supabase/agent-skills
+  Supabase.
+- https://github.com/stripe/ai
+  Stripe.
+- https://github.com/googleworkspace/cli
+  Google Workspace CLI and skills.
+- https://github.com/addyosmani/agent-skills
+  Engineering skills.
+- https://github.com/obra/superpowers
+  Development methodology.
+- https://github.com/wshobson/agents
+  Agents and plugins.
+- https://github.com/davila7/claude-code-templates
+  Large component catalog.
+- https://github.com/affaan-m/ECC
+  Agent harness collection.
+- https://github.com/hesreallyhim/awesome-claude-code
+  Curated list.
+- https://github.com/NVIDIA/SkillSpector
+  Security scanner for agent skills.
+- https://github.com/modelcontextprotocol/servers
+  MCP reference servers.
+- https://github.com/microsoft/playwright-cli
+  Browser automation.
+- https://github.com/microsoft/markitdown
+  Files to Markdown.
+- https://github.com/apify/apify-mcp-server
+  Web data tools (paid service).
+- https://github.com/Panniantong/Agent-Reach
+  Internet access tools for agents.
+- https://github.com/jackwener/OpenCLI
+  Turns sites into commands, can use a logged-in browser.
+- https://github.com/jfarcand/mirroir-mcp
+  Controls an iPhone through macOS.
+- https://github.com/mksglu/context-mode
+  Context window saver.
+- https://github.com/thedotmack/claude-mem
+  Persistent memory, stores session content.
+- https://github.com/open-gsd/gsd-core
+  Spec-driven workflow.
+- https://github.com/Asymptote-Labs/agent-beacon
+  Agent activity monitoring.
+- https://github.com/ahmedkhaleel2004/gitdiagram
+  Diagrams from repositories.
+- https://github.com/langbot-app/LangBot
+  Chat bot platform.
+- https://github.com/every-app/open-seo
+  SEO tool.
+- https://github.com/blader/humanizer
+  Rewrites AI-sounding prose; do not use to evade AI-use rules.
+- https://github.com/petergyang/no-ai-slop
+  Writing clean-up.
+
+Scan status: docs/guide-repos.md in the repository.

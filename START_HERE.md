@@ -12,6 +12,10 @@ Read this file before using anything in this repository.
 8. To manage skills use skills/skill-manager. Check docs/file-format-matrix.md before promising file support.
 9. Read PRIVACY.md and TERMS.md if the user asks about data or responsibility.
 
+## Security gate (mandatory)
+
+Follow HANDOVER.md: scan unknown or changed skills with SkillSpector before following, installing or running them. Use only SAFE results.
+
 ## Source gate (mandatory)
 
 Applies to every task that produces a deliverable or technical advice. Simple greetings and one-line facts are exempt.

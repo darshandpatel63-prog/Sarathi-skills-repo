@@ -30,6 +30,7 @@
 - programming-languages
 - real-game-builder
 - research-assistant
+- safe-skill-gate
 - sarathi
 - scientific-engineering
 - skill-builder
