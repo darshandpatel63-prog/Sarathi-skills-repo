@@ -1,0 +1,713 @@
+[
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+  "purpose": "Word documents",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+  "purpose": "PDF reading, creation and forms",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+  "purpose": "PowerPoint decks",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+  "purpose": "Excel workbooks and formulas",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+  "purpose": "Build and improve skills",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+  "purpose": "Build MCP servers",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+  "purpose": "Develop with the Claude API",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+  "purpose": "Test local web apps in a browser",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+  "purpose": "Richer web artifacts",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "purpose": "Distinctive UI design",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+  "purpose": "Posters and static visual art",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+  "purpose": "Generative art with code",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+  "purpose": "Apply visual themes",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+  "purpose": "Anthropic's own brand style",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+  "purpose": "Internal updates and announcements",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+  "purpose": "Write documents together step by step",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+  "purpose": "Animated GIFs for Slack",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/academy-guide",
+  "purpose": "Guidance toward Anthropic learning material",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/discernment-nudge",
+  "purpose": "Encourages checking AI output critically",
+  "license": "see folder LICENSE",
+  "group": "Anthropic official skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://agentskills.io/specification",
+  "purpose": "The portable SKILL.md format",
+  "license": "see source",
+  "group": "Standards and official platform sources",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/agentskills/agentskills",
+  "purpose": "Specification and reference tooling",
+  "license": "see source",
+  "group": "Standards and official platform sources",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/claude-plugins-official",
+  "purpose": "Claude Code plugin directory",
+  "license": "see source",
+  "group": "Standards and official platform sources",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/openai/plugins",
+  "purpose": "Current Codex plugin and skill examples",
+  "license": "see source",
+  "group": "Standards and official platform sources",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/github/awesome-copilot",
+  "purpose": "Copilot skills, agents and instructions",
+  "license": "see source",
+  "group": "Standards and official platform sources",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/google-gemini/gemini-cli",
+  "purpose": "Gemini CLI, with skill documentation",
+  "license": "see source",
+  "group": "Standards and official platform sources",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "purpose": "Gemini API skills",
+  "license": "see source",
+  "group": "Standards and official platform sources",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/cline/skills",
+  "purpose": "Skills for Cline and compatible agents",
+  "license": "see source",
+  "group": "Standards and official platform sources",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/vercel-labs/skills",
+  "purpose": "CLI to find and install skills across agents",
+  "license": "see source",
+  "group": "Standards and official platform sources",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/remotion-dev/skills",
+  "purpose": "Make videos with React; larger companies need a paid Remotion license",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/heygen-com/hyperframes",
+  "purpose": "Videos and motion graphics from HTML; has telemetry",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/browser-use/video-use",
+  "purpose": "Cut recorded footage; uploads audio to ElevenLabs",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/greensock/gsap-skills",
+  "purpose": "Web animation with GSAP",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/cloudai-x/threejs-skills",
+  "purpose": "3D scenes and shader effects with Three.js",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+  "purpose": "Godot, Unity, Unreal and web games",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "purpose": "Science and research analysis",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/vercel-labs/agent-skills",
+  "purpose": "React and web best practices",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/supabase/agent-skills",
+  "purpose": "Supabase and Postgres",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/expo/skills",
+  "purpose": "React Native mobile apps",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/trailofbits/skills",
+  "purpose": "Security auditing",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/obra/superpowers",
+  "purpose": "Planning, testing and review workflows",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/coreyhaines31/marketingskills",
+  "purpose": "SEO, copywriting and marketing",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/microsoft/skills",
+  "purpose": "Azure and Microsoft SDKs",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/huggingface/skills",
+  "purpose": "ML datasets, training and models",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/cloudflare/skills",
+  "purpose": "Cloudflare Workers and hosting",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/stripe/ai",
+  "purpose": "Payment integration",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/getsentry/skills",
+  "purpose": "Code review and error debugging",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/figma/mcp-server-guide",
+  "purpose": "Figma design to code",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/flutter/skills",
+  "purpose": "Flutter apps",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/android/skills",
+  "purpose": "Native Android",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/firebase/agent-skills",
+  "purpose": "Firebase backend",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/google/skills",
+  "purpose": "Google products and Cloud",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/NVIDIA/skills",
+  "purpose": "GPU and AI infrastructure",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/elevenlabs/skills",
+  "purpose": "Speech and audio (paid API)",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/neondatabase/agent-skills",
+  "purpose": "Neon Postgres",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/mattpocock/skills",
+  "purpose": "Engineering habits and TypeScript",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/kepano/obsidian-skills",
+  "purpose": "Obsidian notes",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/knowledge-work-plugins",
+  "purpose": "Office and business roles",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/anthropics/financial-services",
+  "purpose": "Financial analysis workflows",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/GarethManning/claude-education-skills",
+  "purpose": "Teaching and learning science (share-alike license)",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/Imbad0202/academic-research-skills",
+  "purpose": "Academic research and papers (non-commercial license)",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/gemini-cli-extensions/workspace",
+  "purpose": "Google Workspace from Gemini CLI",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/PatrickJS/awesome-cursorrules",
+  "purpose": "Cursor rule files",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/addyosmani/agent-skills",
+  "purpose": "Software engineering workflows",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/wshobson/agents",
+  "purpose": "Large agents and skills collection",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/makenotion/claude-code-notion-plugin",
+  "purpose": "Notion work",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/apify/agent-skills",
+  "purpose": "Web data collection (paid service)",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/nateherkai/herk-edit-kit",
+  "purpose": "Video editing style kit; overlaps HyperFrames",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/Leonxlnx/earshot",
+  "purpose": "Sound effects for video",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/Vibha-Ramprakash/claude-video-effects",
+  "purpose": "Video effects (non-commercial license)",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/VoltAgent/awesome-agent-skills",
+  "purpose": "Curated index for further search",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+  "purpose": "Community index, unvetted",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/sickn33/antigravity-awesome-skills",
+  "purpose": "Very large unvetted collection; pick single items",
+  "license": "check repository",
+  "group": "Community and vendor skills",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/microsoft/markitdown",
+  "purpose": "Read many formats as Markdown",
+  "license": "check repository",
+  "group": "File and media tools (not skills)",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/docling-project/docling",
+  "purpose": "Parse PDF, Office files and scans",
+  "license": "check repository",
+  "group": "File and media tools (not skills)",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/jgm/pandoc",
+  "purpose": "Convert documents",
+  "license": "check repository",
+  "group": "File and media tools (not skills)",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/ImageMagick/ImageMagick",
+  "purpose": "Edit images",
+  "license": "check repository",
+  "group": "File and media tools (not skills)",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/tesseract-ocr/tesseract",
+  "purpose": "OCR for scans",
+  "license": "check repository",
+  "group": "File and media tools (not skills)",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/FFmpeg/FFmpeg",
+  "purpose": "Process audio and video",
+  "license": "check repository",
+  "group": "File and media tools (not skills)",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ },
+ {
+  "url": "https://github.com/SYSTRAN/faster-whisper",
+  "purpose": "Local transcription",
+  "license": "check repository",
+  "group": "File and media tools (not skills)",
+  "reviewed": "2026-12-26",
+  "review_level": "listed, not audited",
+  "copied": false
+ }
+]

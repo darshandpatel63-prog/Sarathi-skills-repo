@@ -1,0 +1,62 @@
+{
+  "name": "sarathi-skills",
+  "owner": {
+    "name": "sarathi-skills owner"
+  },
+  "plugins": [
+    {
+      "name": "sarathi",
+      "source": "./",
+      "description": "Skill router plus bundled skills",
+      "strict": false,
+      "skills": [
+        "./skills/accessibility",
+        "./skills/ai-ml-apps",
+        "./skills/archives",
+        "./skills/audio-podcast",
+        "./skills/business-productivity",
+        "./skills/catalog-builder",
+        "./skills/code-guardian",
+        "./skills/code-review-security",
+        "./skills/data-analysis",
+        "./skills/database-sql",
+        "./skills/devops-cloud",
+        "./skills/ebooks-publishing",
+        "./skills/elite-dev-studio",
+        "./skills/file-formats",
+        "./skills/high-stakes-domains",
+        "./skills/image-design",
+        "./skills/pdf-workflows",
+        "./skills/presentations",
+        "./skills/programming-languages",
+        "./skills/real-game-builder",
+        "./skills/research-assistant",
+        "./skills/sarathi",
+        "./skills/skill-builder",
+        "./skills/skill-compatibility-adapter",
+        "./skills/skill-deprecation-manager",
+        "./skills/skill-discovery",
+        "./skills/skill-importer",
+        "./skills/skill-manager",
+        "./skills/skill-quality-reviewer",
+        "./skills/skill-repository-researcher",
+        "./skills/skill-security-auditor",
+        "./skills/skill-updater",
+        "./skills/skill-validator",
+        "./skills/software-development",
+        "./skills/spreadsheet-data",
+        "./skills/study-coach",
+        "./skills/teaching-design",
+        "./skills/testing-debugging",
+        "./skills/text-and-structured-data",
+        "./skills/three-d-cad",
+        "./skills/translation-localization",
+        "./skills/ultra-secure-app-builder",
+        "./skills/video-subtitles",
+        "./skills/web-ui-design",
+        "./skills/word-documents",
+        "./skills/writing-editing"
+      ]
+    }
+  ]
+}

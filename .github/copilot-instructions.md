@@ -1,1 +1,1 @@
-Read skills/sarathi/SKILL.md and follow it. Ask the user before cloning, installing or running anything.
+Read START_HERE.md first and follow it.

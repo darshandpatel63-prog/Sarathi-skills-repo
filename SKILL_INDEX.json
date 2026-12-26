@@ -1,0 +1,324 @@
+[
+ {
+  "id": "accessibility",
+  "category": "writing-learning-work",
+  "description": "Check and improve documents, apps and media for accessibility.",
+  "path": "skills/accessibility/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "ai-ml-apps",
+  "category": "development",
+  "description": "Build and evaluate AI applications, retrieval and data pipelines.",
+  "path": "skills/ai-ml-apps/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "archives",
+  "category": "files",
+  "description": "List, extract, create and check zip, tar and gz archives safely.",
+  "path": "skills/archives/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "audio-podcast",
+  "category": "files",
+  "description": "Transcribe, clean, cut and export audio; plan podcasts and show notes.",
+  "path": "skills/audio-podcast/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "business-productivity",
+  "category": "writing-learning-work",
+  "description": "Plan projects, meetings, processes, budgets and customer messages.",
+  "path": "skills/business-productivity/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "catalog-builder",
+  "category": "management",
+  "description": "Generate CATALOG.md and SKILL_INDEX.json from installed skills.",
+  "path": "skills/catalog-builder/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "code-guardian",
+  "category": "router-and-bundled",
+  "description": "All-in-one code safety net for ANY app, website, web app, game, script, APK or ZIP. Runs a security checkup, code-error/bug review, crash analysis, and a red-team style attack and bypass simulation (role-based agents attacking the user's OWN code), then explains every finding and fixes it. Also does ads integration (AdMob/AdSense), ideas and suggestions, and security advice based on the project plan or app type. Use this skill BEFORE every coding task - writing new code, editing or improving old code, debugging, refactoring, reviewing, planning - and whenever the user mentions security, hack, vulnerability, bypass, crash, force close, ANR, bug, error, not working, .apk, .aab, .zip, ads, AdMob, AdSense, even if they never say \"security\".",
+  "path": "skills/code-guardian/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "code-review-security",
+  "category": "development",
+  "description": "Review code for bugs, security and privacy problems.",
+  "path": "skills/code-review-security/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "data-analysis",
+  "category": "writing-learning-work",
+  "description": "Explore, model and visualise data reproducibly.",
+  "path": "skills/data-analysis/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "database-sql",
+  "category": "development",
+  "description": "Design schemas, write queries and migrate databases.",
+  "path": "skills/database-sql/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "devops-cloud",
+  "category": "development",
+  "description": "CI/CD, containers, infrastructure as code, deployment and incidents.",
+  "path": "skills/devops-cloud/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "ebooks-publishing",
+  "category": "files",
+  "description": "Prepare epub, LaTeX, Typst and print-ready publications.",
+  "path": "skills/ebooks-publishing/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "elite-dev-studio",
+  "category": "router-and-bundled",
+  "description": "Use this for ANY web development, app development (mobile/cross-platform), full-stack, SaaS, dashboard, AI tool, or software product request \u2014 building, designing, improving, or planning websites, web apps, mobile apps, backend APIs, databases, AI-integrated products, or UI/UX. Activate whenever the user asks to build, design, code, architect, review, secure, optimize, or plan any digital product \u2014 even a single feature, component, landing page, or \"make this look better,\" not only full builds. Also activate for security review, performance audits, and tech-stack decisions on any web, app, or AI codebase. Sets up a dynamic multi-agent orchestration workflow sized to task complexity, an ultra-premium/cinematic UI-UX system, a preferred modern stack, mandatory security checks, and a mobile-first workflow that asks before adding extra scope. Use even for small requests \u2014 it governs how work is approached.\n",
+  "path": "skills/elite-dev-studio/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "file-formats",
+  "category": "router-and-bundled",
+  "description": "Read, create, edit and convert files such as docx, pptx, xlsx, csv, pdf, txt, md, html, json, xml, yaml, epub, odt, images, audio, video, zip, code and notebooks. Use for any file task.",
+  "path": "skills/file-formats/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "high-stakes-domains",
+  "category": "writing-learning-work",
+  "description": "Extra safeguards for health, legal, financial and safety topics.",
+  "path": "skills/high-stakes-domains/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "image-design",
+  "category": "files",
+  "description": "Inspect, resize, retouch, convert and design PNG, JPEG, WebP, GIF, TIFF and SVG.",
+  "path": "skills/image-design/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "pdf-workflows",
+  "category": "files",
+  "description": "Read, create, merge, split, fill, OCR, redact and validate PDF files.",
+  "path": "skills/pdf-workflows/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "presentations",
+  "category": "files",
+  "description": "Create, edit, redesign and check pptx, ppt and odp presentations.",
+  "path": "skills/presentations/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "programming-languages",
+  "category": "development",
+  "description": "Work in any programming language, including rare and domain-specific ones.",
+  "path": "skills/programming-languages/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "real-game-builder",
+  "category": "router-and-bundled",
+  "description": "Build real, installable games (Android APK/AAB, iOS, Windows/macOS/Linux, console, cross-platform) using the right engine (Unity, Unreal, Godot, native/custom) instead of web apps. Use this skill whenever the user asks to build, make, design, prototype, port, or ship a game, mentions an APK/AAB, Play Store, App Store, Steam, Unity, Unreal, Godot, a game engine, a game jam, a vertical slice, a GDD, game AI, multiplayer, game economy, or level design, even if they never say \"installable\". Default to a native installable build. Produce a browser/HTML/PWA/WebView game ONLY if the user explicitly asks for a web game. Covers research, GDD, scope lock, architecture, assets and licensing, performance, security, QA, release builds, store readiness and evidence-based completion.",
+  "path": "skills/real-game-builder/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "research-assistant",
+  "category": "writing-learning-work",
+  "description": "Plan research, search literature, evaluate sources and manage citations.",
+  "path": "skills/research-assistant/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "sarathi",
+  "category": "router-and-bundled",
+  "description": "Main skill router and safe installer. Use at the start of any task to choose the right skill, ask needed questions and get permission.",
+  "path": "skills/sarathi/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "skill-builder",
+  "category": "management",
+  "description": "Create a new skill when no suitable one exists. Use for workflow gaps.",
+  "path": "skills/skill-builder/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "skill-compatibility-adapter",
+  "category": "management",
+  "description": "Package a portable skill for a specific AI agent using its current official conventions.",
+  "path": "skills/skill-compatibility-adapter/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "skill-deprecation-manager",
+  "category": "management",
+  "description": "Mark outdated or unsafe skills and point to replacements.",
+  "path": "skills/skill-deprecation-manager/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "skill-discovery",
+  "category": "management",
+  "description": "Find existing skills for a task and compare them. Use when no installed skill fits or the user asks which skill to use.",
+  "path": "skills/skill-discovery/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "skill-importer",
+  "category": "management",
+  "description": "Import selected, reviewed skills while keeping license and attribution. Use after a source review.",
+  "path": "skills/skill-importer/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "skill-manager",
+  "category": "router-and-bundled",
+  "description": "List, install, update, remove, audit and troubleshoot agent skills for Claude, Codex, Gemini CLI, Cursor, Copilot and other agents. Use whenever the user wants to manage skills or when two skills conflict.",
+  "path": "skills/skill-manager/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "skill-quality-reviewer",
+  "category": "management",
+  "description": "Review a skill for clarity, trigger accuracy, correctness and output quality.",
+  "path": "skills/skill-quality-reviewer/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "skill-repository-researcher",
+  "category": "management",
+  "description": "Review a repository or skill folder for provenance, license, maintenance, quality and security before it is trusted.",
+  "path": "skills/skill-repository-researcher/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "skill-security-auditor",
+  "category": "management",
+  "description": "Audit skills and dependencies for prompt injection, unsafe commands, secret access and data exfiltration.",
+  "path": "skills/skill-security-auditor/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "skill-updater",
+  "category": "management",
+  "description": "Compare upstream changes with local skills and propose safe updates.",
+  "path": "skills/skill-updater/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "skill-validator",
+  "category": "management",
+  "description": "Check skills against the Agent Skills format, links, scripts and risky patterns.",
+  "path": "skills/skill-validator/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "software-development",
+  "category": "development",
+  "description": "Plan, implement, refactor and document software in any stack.",
+  "path": "skills/software-development/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "spreadsheet-data",
+  "category": "files",
+  "description": "Read, create, edit and clean xlsx, xls, xlsm, ods, csv and tsv files with formulas and charts.",
+  "path": "skills/spreadsheet-data/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "study-coach",
+  "category": "writing-learning-work",
+  "description": "Explain topics, make revision plans, flashcards and practice questions for students.",
+  "path": "skills/study-coach/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "teaching-design",
+  "category": "writing-learning-work",
+  "description": "Design lessons, assignments and rubrics for educators.",
+  "path": "skills/teaching-design/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "testing-debugging",
+  "category": "development",
+  "description": "Reproduce, diagnose and fix bugs; write unit to end-to-end tests.",
+  "path": "skills/testing-debugging/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "text-and-structured-data",
+  "category": "files",
+  "description": "Read, edit, convert and validate md, txt, rst, html, xml, json, yaml, toml, ini and jsonl.",
+  "path": "skills/text-and-structured-data/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "three-d-cad",
+  "category": "files",
+  "description": "Inspect, convert and validate glTF, OBJ, STL, FBX, STEP, DXF and related 3D or CAD files.",
+  "path": "skills/three-d-cad/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "translation-localization",
+  "category": "writing-learning-work",
+  "description": "Translate and localise text, dates, numbers and right-to-left layouts.",
+  "path": "skills/translation-localization/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "ultra-secure-app-builder",
+  "category": "router-and-bundled",
+  "description": "Build complete, secure, ultra-premium native APPS for Android, iOS, Windows, macOS, Linux and other systems the user chooses (one shared codebase when practical). Plans the whole project in BLUEPRINT.md first, researches existing apps and user feedback, designs a one-of-a-kind UI, runs a multi-agent crew with controller agents, writes the needed permission-request code, and ships a hack-resistant backend with secret handling, privacy by design, disaster recovery, supply-chain security, key lifecycle, secure updates/rollback, abuse/fraud detection and continuous security regression tests. Use whenever the user wants to create, design, plan, improve or review an app - \"mobile app\", \"Android/iOS/Windows/Mac/Linux app\", \"desktop app\", \"app idea\", \"app UI\", \"app backend\", \"make me an app like X\", \"add feature to my app\", \"blueprint\" - even if they never say \"skill\" or \"secure\". Default deliverable is an app, NOT a website; web only if explicitly asked. Also for security review of any app or backend.",
+  "path": "skills/ultra-secure-app-builder/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "video-subtitles",
+  "category": "files",
+  "description": "Cut, join, caption and export video; write SRT, VTT and ASS subtitles.",
+  "path": "skills/video-subtitles/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "web-ui-design",
+  "category": "development",
+  "description": "Design responsive, accessible interfaces and turn designs into code.",
+  "path": "skills/web-ui-design/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "word-documents",
+  "category": "files",
+  "description": "Read, create, edit and convert docx, doc, odt and rtf documents, including reports, resumes and contracts.",
+  "path": "skills/word-documents/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "writing-editing",
+  "category": "writing-learning-work",
+  "description": "Draft, edit, proofread and fact-check any writing.",
+  "path": "skills/writing-editing/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ }
+]
