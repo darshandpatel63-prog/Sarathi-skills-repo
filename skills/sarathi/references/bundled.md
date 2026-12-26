@@ -9,6 +9,7 @@
 - catalog-builder
 - code-guardian
 - code-review-security
+- creative-assets
 - data-analysis
 - database-sql
 - devops-cloud
@@ -18,6 +19,7 @@
 - file-formats
 - high-stakes-domains
 - image-design
+- infographics-diagrams
 - marketing-seo
 - mobile-app-development
 - office-administration
@@ -49,6 +51,7 @@
 - three-d-cad
 - translation-localization
 - ultra-secure-app-builder
+- video-production
 - video-subtitles
 - web-ui-design
 - word-documents

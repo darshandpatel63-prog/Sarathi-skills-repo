@@ -1179,5 +1179,1005 @@
   "code_files": 10,
   "reviewed": "2026-12-26",
   "review_level": "automated inventory, not audited"
+ },
+ {
+  "url": "https://github.com/adobe/skills",
+  "purpose": "Adobe products",
+  "group": "Company skills",
+  "license": "Apache-2.0",
+  "commit": "0617824691fde1fc7c63556f0858fffb1afbc51d",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/Shopify/Shopify-AI-Toolkit",
+  "purpose": "Shopify development",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "edc77e437888c56fb9960f862858792056c8d196",
+  "last_commit": "2026-12-17",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/awslabs/agent-plugins",
+  "purpose": "AWS plugins",
+  "group": "Company skills",
+  "license": "Apache-2.0",
+  "commit": "166915af63c9d3eb7e966c810845cb14e599eb3b",
+  "last_commit": "2026-12-12",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/aws/agent-toolkit-for-aws",
+  "purpose": "AWS",
+  "group": "Company skills",
+  "license": "Apache-2.0",
+  "commit": "554ab0a7d67c5f12181c09873c1cf19afa3b270a",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/atlassian/atlassian-mcp-server",
+  "purpose": "Jira and Confluence",
+  "group": "Company skills",
+  "license": "Apache-2.0",
+  "commit": "1b4f2d5304589c9a562753850150843bb4fea2a5",
+  "last_commit": "2026-12-21",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/makenotion/skills",
+  "purpose": "Notion",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "10e976aa591995fd60c75ef13beba1a8aa827fcc",
+  "last_commit": "2026-09-22",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/google-labs-code/stitch-skills",
+  "purpose": "Google Stitch design",
+  "group": "Company skills",
+  "license": "Apache-2.0",
+  "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+  "last_commit": "2026-12-21",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/googleworkspace/cli",
+  "purpose": "Google Workspace: Docs, Sheets, Slides, Drive",
+  "group": "Company skills",
+  "license": "Apache-2.0",
+  "commit": "a03c82b813732736e64d62910fd98f48b01a40c7",
+  "last_commit": "2026-12-15",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/dart-lang/skills",
+  "purpose": "Dart",
+  "group": "Company skills",
+  "license": "BSD",
+  "commit": "f8b0bb938461e87c0fd0bd440f9777b7febc6c76",
+  "last_commit": "2026-12-07",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/angular/skills",
+  "purpose": "Angular",
+  "group": "Company skills",
+  "license": "see repository",
+  "commit": "d7fa647197e2f4dc35cb66db4d1b0c2d86be13a5",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/facebook/react",
+  "purpose": "React repository maintenance skills (Meta)",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "599f5cd016e136d27f191af4312be13d20284397",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/microsoft/skills-for-fabric",
+  "purpose": "Microsoft Fabric",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "25648a4efe364a302bf07940c8792ea98aab4047",
+  "last_commit": "2026-12-20",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/MicrosoftDocs/Agent-Skills",
+  "purpose": "Azure documentation skills",
+  "group": "Company skills",
+  "license": "see repository",
+  "commit": "245898aba94172cac5b2853283b207299ad8dd01",
+  "last_commit": "2026-12-21",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/databricks/databricks-agent-skills",
+  "purpose": "Databricks",
+  "group": "Company skills",
+  "license": "see repository",
+  "commit": "c61d17f5a939328dc0bb4befd66920cd5146ff22",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/docker/skills",
+  "purpose": "Docker",
+  "group": "Company skills",
+  "license": "Apache-2.0",
+  "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+  "last_commit": "2026-12-22",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/elastic/agent-skills",
+  "purpose": "Elastic",
+  "group": "Company skills",
+  "license": "Apache-2.0",
+  "commit": "73360597b91126b30626295178c943d6df685795",
+  "last_commit": "2026-12-22",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/forcedotcom/sf-skills",
+  "purpose": "Salesforce",
+  "group": "Company skills",
+  "license": "Apache-2.0",
+  "commit": "fab973be4785b7f18d776479b74636c62490bb04",
+  "last_commit": "2026-12-15",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/oracle/skills",
+  "purpose": "Oracle",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "c49153f27308b7cfafa2eb8c583bf22b18d20b88",
+  "last_commit": "2026-12-14",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/JetBrains/skills",
+  "purpose": "JetBrains",
+  "group": "Company skills",
+  "license": "see repository",
+  "commit": "3f53782dec7b5424bf6e8efbb90a46ee26f31798",
+  "last_commit": "2026-10-21",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/firecrawl/skills",
+  "purpose": "Web data with Firecrawl",
+  "group": "Company skills",
+  "license": "see repository",
+  "commit": "8c54cb496df8e44d3559efa6141b2fb342e3ae12",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/fal-ai-community/skills",
+  "purpose": "fal image and video generation (paid API)",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "d002845b98ab6c19757cab9d73f5865407baa940",
+  "last_commit": "2026-12-17",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/runwayml/skills",
+  "purpose": "Runway video (paid API)",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "6e98d3f3540705331acd748d75427f4bd7c90ce1",
+  "last_commit": "2026-10-30",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/higgsfield-ai/skills",
+  "purpose": "Higgsfield media generation (paid service)",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+  "last_commit": "2026-11-05",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/black-forest-labs/skills",
+  "purpose": "FLUX image generation",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "8907d515b0ac270a988ec7a239add81ee13d6cba",
+  "last_commit": "2026-08-26",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/deepgram/skills",
+  "purpose": "Speech services",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "e8074974d40b2681b244c590703706aff12c0492",
+  "last_commit": "2026-12-18",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/AssemblyAI/assemblyai-skill",
+  "purpose": "Speech to text",
+  "group": "Company skills",
+  "license": "see repository",
+  "commit": "6977e586da33a7b479ec17e416762d34d3b4bafd",
+  "last_commit": "2026-12-23",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/slackapi/slack-mcp-plugin",
+  "purpose": "Slack",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "1654b619c4f940bf6b87d2bef8ee2a7498ab3dcd",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/twilio/ai",
+  "purpose": "Messaging and voice",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "10beb411cb5ddcecc016a9c740906a4f521cbcde",
+  "last_commit": "2026-12-21",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/brave/brave-search-skills",
+  "purpose": "Web search",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "f6ca7fe53fe841a68f70c6221b8f3056c46bfeaf",
+  "last_commit": "2026-12-07",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/tavily-ai/skills",
+  "purpose": "Web research",
+  "group": "Company skills",
+  "license": "MIT",
+  "commit": "7805c202e844e1542d54a2458dbcec8e08245eef",
+  "last_commit": "2026-12-03",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "purpose": "Browser debugging",
+  "group": "Company skills",
+  "license": "BSD",
+  "commit": "2b6ac5072dec6da8b4812b135739c0e103f09f6f",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/microsoft/playwright-cli",
+  "purpose": "Browser automation",
+  "group": "Company skills",
+  "license": "Apache-2.0",
+  "commit": "e21cc1fbaaff0f57dedc4e1a07f174978f729403",
+  "last_commit": "2026-12-21",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/GoogleChrome/modern-web-guidance",
+  "purpose": "Modern web practice",
+  "group": "Company skills",
+  "license": "Apache-2.0",
+  "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+  "last_commit": "2026-12-14",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/remotion-dev/remotion",
+  "purpose": "Video from React; companies may need a paid license",
+  "group": "Video editing and motion",
+  "license": "custom Remotion license",
+  "commit": "b6891efa79254b1f1fda7a2a93f32dd6d00ded14",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/remotion-dev/template-tiktok",
+  "purpose": "Captioned vertical video template",
+  "group": "Video editing and motion",
+  "license": "see repository",
+  "commit": "e1e0d15bc9bddae2f49b97a7b09e9657dd5ad549",
+  "last_commit": "2026-11-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/motion-canvas/motion-canvas",
+  "purpose": "Code-driven animations",
+  "group": "Video editing and motion",
+  "license": "MIT",
+  "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+  "last_commit": "2026-07-02",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/redotvideo/revideo",
+  "purpose": "Programmatic video editing",
+  "group": "Video editing and motion",
+  "license": "MIT",
+  "commit": "b5de67a009a55aa2768a1e178b0446b2479a0b4e",
+  "last_commit": "2026-07-15",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/gl-transitions/gl-transitions",
+  "purpose": "Transition effects",
+  "group": "Video editing and motion",
+  "license": "MIT",
+  "commit": "938f483816ad85bfb93d5ea20201e9be211f3d07",
+  "last_commit": "2026-12-23",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/mifi/editly",
+  "purpose": "Command-line video editing",
+  "group": "Video editing and motion",
+  "license": "MIT",
+  "commit": "dc46674052eacd15ef6e0f563a58eb378b3804ad",
+  "last_commit": "2025-02-20",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/Zulko/moviepy",
+  "purpose": "Video editing in Python",
+  "group": "Video editing and motion",
+  "license": "see repository",
+  "commit": "211e4b15f6ce4f34a6a9efbfff40590e43a68f77",
+  "last_commit": "2026-08-26",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/mltframework/shotcut",
+  "purpose": "Desktop video editor",
+  "group": "Video editing and motion",
+  "license": "GPL",
+  "commit": "e0d4b0f0cfa0b115e2efecf511ff966109fa8fe9",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/KDE/kdenlive",
+  "purpose": "Desktop video editor",
+  "group": "Video editing and motion",
+  "license": "GPL",
+  "commit": "68bcd111f4dde55f66c35e12cce1ecdece52dd52",
+  "last_commit": "2026-12-26",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/OpenShot/openshot-qt",
+  "purpose": "Desktop video editor",
+  "group": "Video editing and motion",
+  "license": "GPL",
+  "commit": "1848cde9740e93aba94244867a7e2595708f2a8d",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/obsproject/obs-studio",
+  "purpose": "Recording and streaming",
+  "group": "Video editing and motion",
+  "license": "LGPL",
+  "commit": "1aa92f2402ef4ef79c867e412a57ddc2f344e276",
+  "last_commit": "2026-12-23",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/WyattBlue/auto-editor",
+  "purpose": "Remove silences automatically",
+  "group": "Video editing and motion",
+  "license": "see repository",
+  "commit": "5473abee04c3531df751cb6b9c37820baf803171",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/openai/whisper",
+  "purpose": "Speech to text for captions",
+  "group": "Video editing and motion",
+  "license": "MIT",
+  "commit": "86098128c0b4f24f0e2aa2994de830614b474227",
+  "last_commit": "2026-08-31",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/m-bain/whisperX",
+  "purpose": "Word-level caption timing",
+  "group": "Video editing and motion",
+  "license": "BSD",
+  "commit": "46a4714dd56f39ff83c037dd63680abfcd287178",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/airbnb/lottie-web",
+  "purpose": "Animation player",
+  "group": "Video editing and motion",
+  "license": "MIT",
+  "commit": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+  "last_commit": "2024-11-19",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/LottieFiles/dotlottie-web",
+  "purpose": "Lottie player",
+  "group": "Video editing and motion",
+  "license": "MIT",
+  "commit": "032d33d6f282914e589eb6bf18e69d290124aa2d",
+  "last_commit": "2026-12-22",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/ManimCommunity/manim",
+  "purpose": "Math and explainer animation",
+  "group": "Video editing and motion",
+  "license": "MIT",
+  "commit": "7c11535be64c452971bb05706e64eaa3f23dde8f",
+  "last_commit": "2026-12-26",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/audacity/audacity",
+  "purpose": "Audio editor",
+  "group": "Sound effects and audio",
+  "license": "GPL",
+  "commit": "f29cf3d9220dcf8fd053c54064fdd70976bc57d9",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/Tonejs/Tone.js",
+  "purpose": "Synthesize sound in the browser",
+  "group": "Sound effects and audio",
+  "license": "MIT",
+  "commit": "92135cae10d5f9791a65f7fdccd069f8a83f38a0",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/goldfire/howler.js",
+  "purpose": "Play audio on the web",
+  "group": "Sound effects and audio",
+  "license": "MIT",
+  "commit": "1d3053576a860e9854645493ad6c4a72c6cc6e45",
+  "last_commit": "2025-11-23",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/chr15m/jsfxr",
+  "purpose": "Generate retro sound effects",
+  "group": "Sound effects and audio",
+  "license": "see repository",
+  "commit": "b7b6aa27d62f8f356db267276bf54b451555c49d",
+  "last_commit": "2026-05-05",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/facebookresearch/audiocraft",
+  "purpose": "AI audio generation; model licenses differ and may be non-commercial",
+  "group": "Sound effects and audio",
+  "license": "MIT",
+  "commit": "896ec7c47f5e5d1e5aa1e4b260c4405328bf009d",
+  "last_commit": "2025-03-13",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/spotify/pedalboard",
+  "purpose": "Audio effects in Python",
+  "group": "Sound effects and audio",
+  "license": "GPL",
+  "commit": "ef2aa99cfd1f3e8fa7b253756036fdbcf229eec6",
+  "last_commit": "2026-11-09",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/Comfy-Org/ComfyUI",
+  "purpose": "Node-based image and video generation; model licenses differ",
+  "group": "Images, design and infographics",
+  "license": "GPL",
+  "commit": "42fcf290e59d10fc02f0ffeda9a2be8232402b88",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/blender/blender",
+  "purpose": "3D, motion and compositing",
+  "group": "Images, design and infographics",
+  "license": "GPL",
+  "commit": "322b32c6356a3eb85a78b3a3d7151f6478610f55",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/penpot/penpot",
+  "purpose": "Interface design",
+  "group": "Images, design and infographics",
+  "license": "MPL",
+  "commit": "7d269efb394d2a54f0b4c7faf637c87a1e2d1a45",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/excalidraw/excalidraw",
+  "purpose": "Hand-drawn diagrams",
+  "group": "Images, design and infographics",
+  "license": "MIT",
+  "commit": "c2afe49b0c37eef1983e65fc6a4a15d873a1fd0c",
+  "last_commit": "2026-12-22",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/antvis/Infographic",
+  "purpose": "Infographic templates and rendering",
+  "group": "Images, design and infographics",
+  "license": "MIT",
+  "commit": "5e456896e2c9731c5f031a9a6b50c36eb856f585",
+  "last_commit": "2026-12-02",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/antvis/mcp-server-chart",
+  "purpose": "Charts for agents; may call an online service",
+  "group": "Images, design and infographics",
+  "license": "MIT",
+  "commit": "301379e5ec691106067315d5a15063545f27cf6d",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/mermaid-js/mermaid",
+  "purpose": "Diagrams from text",
+  "group": "Images, design and infographics",
+  "license": "MIT",
+  "commit": "ef22d26f0e006097633e95145c004f625708b6da",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/plantuml/plantuml",
+  "purpose": "UML diagrams",
+  "group": "Images, design and infographics",
+  "license": "GPL",
+  "commit": "fea90fc6fb66ab6626a8af5faa28c686c5670646",
+  "last_commit": "2026-12-23",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/d3/d3",
+  "purpose": "Custom data visualization",
+  "group": "Images, design and infographics",
+  "license": "see repository",
+  "commit": "04628441044a8259892ea722146872eb7c58a41e",
+  "last_commit": "2026-12-12",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/apache/echarts",
+  "purpose": "Charts",
+  "group": "Images, design and infographics",
+  "license": "Apache-2.0",
+  "commit": "51b1f214ab522b2737f2833b43a55b42fa219dc2",
+  "last_commit": "2026-12-16",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/chartjs/Chart.js",
+  "purpose": "Simple charts",
+  "group": "Images, design and infographics",
+  "license": "MIT",
+  "commit": "75ccd56ecb4f19b4ae28acec85cab66aa189c4d5",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/fabricjs/fabric.js",
+  "purpose": "Canvas editor building",
+  "group": "Images, design and infographics",
+  "license": "MIT",
+  "commit": "67290ce58e5f96a0bdd15b28643129f9474ce552",
+  "last_commit": "2026-12-23",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/konvajs/konva",
+  "purpose": "2D canvas graphics",
+  "group": "Images, design and infographics",
+  "license": "MIT",
+  "commit": "2e31c02b71ee76f034e808897e91cc85721aeaad",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/lovell/sharp",
+  "purpose": "Fast image processing",
+  "group": "Images, design and infographics",
+  "license": "Apache-2.0",
+  "commit": "c9234b9b5c8a70b272a5468b008a2c86558039c0",
+  "last_commit": "2026-12-07",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/danielgatis/rembg",
+  "purpose": "Background removal",
+  "group": "Images, design and infographics",
+  "license": "MIT",
+  "commit": "18c4a9055bb4de3b13cf233a1cc11970ebefe2c5",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/hakimel/reveal.js",
+  "purpose": "HTML slides",
+  "group": "Presentations",
+  "license": "MIT",
+  "commit": "e240e175232fa2de660a02bc0d7bf5f655b159bb",
+  "last_commit": "2026-09-30",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/slidevjs/slidev",
+  "purpose": "Markdown slides with themes",
+  "group": "Presentations",
+  "license": "MIT",
+  "commit": "d6246eaf5087668cffa4756c9efa723a64fe4e96",
+  "last_commit": "2026-12-21",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/marp-team/marp",
+  "purpose": "Markdown to slides",
+  "group": "Presentations",
+  "license": "MIT",
+  "commit": "95263d5a0df563633ef6611c986b34b55f936eaa",
+  "last_commit": "2026-11-07",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/gitbrent/PptxGenJS",
+  "purpose": "Create PPTX",
+  "group": "Presentations",
+  "license": "MIT",
+  "commit": "3c9ec1b687c174952166f6a34b5e87ebf69fa469",
+  "last_commit": "2025-06-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/scanny/python-pptx",
+  "purpose": "Read and edit PPTX",
+  "group": "Presentations",
+  "license": "MIT",
+  "commit": "278b47b1dedd5b46ee84c286e77cdfb0bf4594be",
+  "last_commit": "2024-08-07",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/python-openxml/python-docx",
+  "purpose": "Edit DOCX",
+  "group": "Documents, PDF and spreadsheets",
+  "license": "MIT",
+  "commit": "e45454602b53e8e572b179ccf1c91093ec9f4ed7",
+  "last_commit": "2025-06-16",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/open-xml-templating/docxtemplater",
+  "purpose": "DOCX and PPTX templates; some modules are paid",
+  "group": "Documents, PDF and spreadsheets",
+  "license": "MIT",
+  "commit": "cc19f381a3d2d1e6335a4644edad81c07f1a62b2",
+  "last_commit": "2026-12-23",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/quarto-dev/quarto-cli",
+  "purpose": "Publishing from Markdown",
+  "group": "Documents, PDF and spreadsheets",
+  "license": "MIT",
+  "commit": "37ceb08601595ed145b874270ced7a931048db1d",
+  "last_commit": "2026-12-22",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/typst/packages",
+  "purpose": "Typst templates and packages",
+  "group": "Documents, PDF and spreadsheets",
+  "license": "Apache-2.0",
+  "commit": "5aa7faa0e0c5c5a9cbffc8cf61b346a414928d26",
+  "last_commit": "2026-12-22",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/Wandmalfarbe/pandoc-latex-template",
+  "purpose": "PDF report template",
+  "group": "Documents, PDF and spreadsheets",
+  "license": "BSD",
+  "commit": "93cc5b8e08c658da012d7609491ae72b1aff72fc",
+  "last_commit": "2026-07-04",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+  "purpose": "PDF toolbox; check edition terms",
+  "group": "Documents, PDF and spreadsheets",
+  "license": "MIT",
+  "commit": "8e6dbb291d4a9665b7dc9fe690578067b6e54180",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/py-pdf/pypdf",
+  "purpose": "PDF manipulation",
+  "group": "Documents, PDF and spreadsheets",
+  "license": "BSD",
+  "commit": "4b6ca7cbc4ff90ddd5280053afe364cba9db25d9",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/Hopding/pdf-lib",
+  "purpose": "PDF editing in JavaScript; inactive",
+  "group": "Documents, PDF and spreadsheets",
+  "license": "MIT",
+  "commit": "93dd36e85aa659a3bca09867d2d8fac172501fbe",
+  "last_commit": "2021-11-11",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/exceljs/exceljs",
+  "purpose": "Excel in JavaScript",
+  "group": "Documents, PDF and spreadsheets",
+  "license": "MIT",
+  "commit": "5bed18b45e824f409b08456b59b87430ded023ab",
+  "last_commit": "2024-01-12",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/SheetJS/sheetjs",
+  "purpose": "Spreadsheet parsing; GitHub copy may lag",
+  "group": "Documents, PDF and spreadsheets",
+  "license": "Apache-2.0",
+  "commit": "3f44ddd99c704d7ca35ea76fef7b8af2d2d435cb",
+  "last_commit": "2024-01-31",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/jmcnamara/XlsxWriter",
+  "purpose": "Create XLSX with charts",
+  "group": "Documents, PDF and spreadsheets",
+  "license": "BSD",
+  "commit": "6cb4444f8b38c2fe0a8b7668bb7e94d8f57113b3",
+  "last_commit": "2026-12-22",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/shadcn-ui/ui",
+  "purpose": "UI components",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "MIT",
+  "commit": "7d685c2bd1f478c9227ccf762c5724d98d15bbcd",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/magicuidesign/magicui",
+  "purpose": "Animated components",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "MIT",
+  "commit": "7c5eae16632790f192b5938b09a109b776682742",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/DavidHDev/react-bits",
+  "purpose": "Animated React effects; MIT with Commons Clause restrictions",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "MIT with Commons Clause",
+  "commit": "b63089a93961c5466ed1a9eaa6518e51c7586dad",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/animate-css/animate.css",
+  "purpose": "CSS animations",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "MIT",
+  "commit": "3f8ab233dbbd9d2fe577528d2296382954be3d1a",
+  "last_commit": "2024-03-02",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/motiondivision/motion",
+  "purpose": "Web animation",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "MIT",
+  "commit": "95c12c662dafdc03a923567d930a132b33e585f4",
+  "last_commit": "2026-12-15",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/tsparticles/tsparticles",
+  "purpose": "Particle effects",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "MIT",
+  "commit": "814efd3b661df2e0594168430926331ff753a0e6",
+  "last_commit": "2026-11-18",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/pmndrs/drei",
+  "purpose": "React Three Fiber helpers",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "MIT",
+  "commit": "cde4f6aedb2a8a2cc22ea6b6b5209ce4dca3d823",
+  "last_commit": "2026-12-03",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/lucide-icons/lucide",
+  "purpose": "Icons",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "see repository",
+  "commit": "d12716834ef2abe45c351e72f023ab69b6738fe2",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/tabler/tabler-icons",
+  "purpose": "Icons",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "MIT",
+  "commit": "169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/google/fonts",
+  "purpose": "Fonts; license per family",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "see repository",
+  "commit": "d50d12f162efc7bde4ce60f64b03949c56c9f317",
+  "last_commit": "2026-12-25",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/google/material-design-icons",
+  "purpose": "Icons",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "Apache-2.0",
+  "commit": "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7",
+  "last_commit": "2026-10-23",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/tailwindlabs/tailwindcss",
+  "purpose": "Styling",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "MIT",
+  "commit": "4a74dde2ee972de7f58548ac6f8b626ffc19f002",
+  "last_commit": "2026-12-09",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/storybookjs/storybook",
+  "purpose": "Component workbench",
+  "group": "Interface templates, effects, icons and fonts",
+  "license": "MIT",
+  "commit": "6d462d75cebc8b5cd281d6315a50a397437de03e",
+  "last_commit": "2026-12-24",
+  "copied": false,
+  "review_level": "listed, not audited"
  }
 ]

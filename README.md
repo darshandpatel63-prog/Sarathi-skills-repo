@@ -11,8 +11,9 @@ A portable library of AI-agent skills for developers, creators, students, resear
 - [File formats](docs/file-format-matrix.md)
 - [Languages](skills/programming-languages/references/languages.md)
 - [External repositories with descriptions](SOURCES.md)
+- [Creative toolkit: templates, effects, sound, tools](docs/creative-toolkit.md)
 - [Getting started](docs/getting-started.md)
-- [License](LICENSE), [Notice](NOTICE), [Privacy](PRIVACY.md), [Terms](TERMS.md), [Security](SECURITY.md)
+- [License](LICENSE.md), [Notice](NOTICE), [Privacy](PRIVACY.md), [Terms](TERMS.md), [Security](SECURITY.md)
 
 ## Claude Code
 ```

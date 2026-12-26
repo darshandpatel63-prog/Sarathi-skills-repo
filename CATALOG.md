@@ -1,4 +1,4 @@
-# Catalog (53 skills)
+# Catalog (56 skills)
 
 External sources: [SOURCES.md](SOURCES.md)
 
@@ -20,13 +20,16 @@ External sources: [SOURCES.md](SOURCES.md)
 
 - [archives](skills/archives/SKILL.md): List, extract, create and check zip, tar and gz archives safely.
 - [audio-podcast](skills/audio-podcast/SKILL.md): Transcribe, clean, cut and export audio; plan podcasts and show notes.
+- [creative-assets](skills/creative-assets/SKILL.md): Find templates, effects, icons, fonts, music and sound effects and check their licences. Use before reusing any creative asset.
 - [ebooks-publishing](skills/ebooks-publishing/SKILL.md): Prepare epub, LaTeX, Typst and print-ready publications.
 - [image-design](skills/image-design/SKILL.md): Inspect, resize, retouch, convert and design PNG, JPEG, WebP, GIF, TIFF and SVG.
+- [infographics-diagrams](skills/infographics-diagrams/SKILL.md): Create infographics, charts, flowcharts and diagrams with accurate data.
 - [pdf-workflows](skills/pdf-workflows/SKILL.md): Read, create, merge, split, fill, OCR, redact and validate PDF files.
 - [presentations](skills/presentations/SKILL.md): Create, edit, redesign and check pptx, ppt and odp presentations.
 - [spreadsheet-data](skills/spreadsheet-data/SKILL.md): Read, create, edit and clean xlsx, xls, xlsm, ods, csv and tsv files with formulas and charts.
 - [text-and-structured-data](skills/text-and-structured-data/SKILL.md): Read, edit, convert and validate md, txt, rst, html, xml, json, yaml, toml, ini and jsonl.
 - [three-d-cad](skills/three-d-cad/SKILL.md): Inspect, convert and validate glTF, OBJ, STL, FBX, STEP, DXF and related 3D or CAD files.
+- [video-production](skills/video-production/SKILL.md): Plan and edit videos with transitions, captions, effects and sound effects. Use for reels, shorts, explainers and long videos.
 - [video-subtitles](skills/video-subtitles/SKILL.md): Cut, join, caption and export video; write SRT, VTT and ASS subtitles.
 - [word-documents](skills/word-documents/SKILL.md): Read, create, edit and convert docx, doc, odt and rtf documents, including reports, resumes and contracts.
 

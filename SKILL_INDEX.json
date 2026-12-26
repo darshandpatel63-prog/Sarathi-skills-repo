@@ -63,6 +63,13 @@
   "status": "structure-validated, behavior not tested"
  },
  {
+  "id": "creative-assets",
+  "category": "files",
+  "description": "Find templates, effects, icons, fonts, music and sound effects and check their licences. Use before reusing any creative asset.",
+  "path": "skills/creative-assets/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
   "id": "data-analysis",
   "category": "writing-learning-work",
   "description": "Explore, model and visualise data reproducibly.",
@@ -123,6 +130,13 @@
   "category": "files",
   "description": "Inspect, resize, retouch, convert and design PNG, JPEG, WebP, GIF, TIFF and SVG.",
   "path": "skills/image-design/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "infographics-diagrams",
+  "category": "files",
+  "description": "Create infographics, charts, flowcharts and diagrams with accurate data.",
+  "path": "skills/infographics-diagrams/SKILL.md",
   "status": "structure-validated, behavior not tested"
  },
  {
@@ -340,6 +354,13 @@
   "category": "router-and-bundled",
   "description": "Build complete, secure, ultra-premium native APPS for Android, iOS, Windows, macOS, Linux and other systems the user chooses (one shared codebase when practical). Plans the whole project in BLUEPRINT.md first, researches existing apps and user feedback, designs a one-of-a-kind UI, runs a multi-agent crew with controller agents, writes the needed permission-request code, and ships a hack-resistant backend with secret handling, privacy by design, disaster recovery, supply-chain security, key lifecycle, secure updates/rollback, abuse/fraud detection and continuous security regression tests. Use whenever the user wants to create, design, plan, improve or review an app - \"mobile app\", \"Android/iOS/Windows/Mac/Linux app\", \"desktop app\", \"app idea\", \"app UI\", \"app backend\", \"make me an app like X\", \"add feature to my app\", \"blueprint\" - even if they never say \"skill\" or \"secure\". Default deliverable is an app, NOT a website; web only if explicitly asked. Also for security review of any app or backend.",
   "path": "skills/ultra-secure-app-builder/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "video-production",
+  "category": "files",
+  "description": "Plan and edit videos with transitions, captions, effects and sound effects. Use for reels, shorts, explainers and long videos.",
+  "path": "skills/video-production/SKILL.md",
   "status": "structure-validated, behavior not tested"
  },
  {

@@ -278,3 +278,74 @@ Links only. Checked 2026-12-26 by cloning file listings: existence, commit, root
 - https://github.com/vercel-labs/skills
   CLI to find and install skills across agents. Commit `cf40f6eb937e`, last change 2026-12-23, license: MIT, skills: 5, code files: 203.
   Example path: `.automations/pr-labeling/skills/pr-labeling/SKILL.md`
+
+## Official skills and plugins from companies
+
+- https://github.com/adobe/skills
+  Adobe products. License: Apache-2.0; last change 2026-12-25; skills: 171.
+- https://github.com/Shopify/Shopify-AI-Toolkit
+  Shopify development. License: MIT; last change 2026-12-17; skills: 23.
+- https://github.com/awslabs/agent-plugins
+  AWS plugins. License: Apache-2.0; last change 2026-12-12; skills: 34.
+- https://github.com/aws/agent-toolkit-for-aws
+  AWS. License: Apache-2.0; last change 2026-12-24; skills: 232.
+- https://github.com/atlassian/atlassian-mcp-server
+  Jira and Confluence. License: Apache-2.0; last change 2026-12-21; skills: 21.
+- https://github.com/makenotion/skills
+  Notion. License: MIT; last change 2026-09-22; skills: 2.
+- https://github.com/google-labs-code/stitch-skills
+  Google Stitch design. License: Apache-2.0; last change 2026-12-21; skills: 16.
+- https://github.com/googleworkspace/cli
+  Google Workspace: Docs, Sheets, Slides, Drive. License: Apache-2.0; last change 2026-12-15; skills: 95.
+- https://github.com/dart-lang/skills
+  Dart. License: BSD; last change 2026-12-07; skills: 15.
+- https://github.com/angular/skills
+  Angular. License: see repository; last change 2026-12-24; skills: 2.
+- https://github.com/facebook/react
+  React repository maintenance skills (Meta). License: MIT; last change 2026-12-24; skills: 14.
+- https://github.com/microsoft/skills-for-fabric
+  Microsoft Fabric. License: MIT; last change 2026-12-20; skills: 62.
+- https://github.com/MicrosoftDocs/Agent-Skills
+  Azure documentation skills. License: see repository; last change 2026-12-21; skills: 201.
+- https://github.com/databricks/databricks-agent-skills
+  Databricks. License: see repository; last change 2026-12-25; skills: 237.
+- https://github.com/docker/skills
+  Docker. License: Apache-2.0; last change 2026-12-22; skills: 11.
+- https://github.com/elastic/agent-skills
+  Elastic. License: Apache-2.0; last change 2026-12-22; skills: 62.
+- https://github.com/forcedotcom/sf-skills
+  Salesforce. License: Apache-2.0; last change 2026-12-15; skills: 458.
+- https://github.com/oracle/skills
+  Oracle. License: MIT; last change 2026-12-14; skills: 30.
+- https://github.com/JetBrains/skills
+  JetBrains. License: see repository; last change 2026-10-21; skills: 130.
+- https://github.com/firecrawl/skills
+  Web data with Firecrawl. License: see repository; last change 2026-12-25; skills: 290.
+- https://github.com/fal-ai-community/skills
+  fal image and video generation (paid API). License: MIT; last change 2026-12-17; skills: 42.
+- https://github.com/runwayml/skills
+  Runway video (paid API). License: MIT; last change 2026-10-30; skills: 14.
+- https://github.com/higgsfield-ai/skills
+  Higgsfield media generation (paid service). License: MIT; last change 2026-11-05; skills: 9.
+- https://github.com/black-forest-labs/skills
+  FLUX image generation. License: MIT; last change 2026-08-26; skills: 10.
+- https://github.com/deepgram/skills
+  Speech services. License: MIT; last change 2026-12-18; skills: 15.
+- https://github.com/AssemblyAI/assemblyai-skill
+  Speech to text. License: see repository; last change 2026-12-23; skills: 1.
+- https://github.com/slackapi/slack-mcp-plugin
+  Slack. License: MIT; last change 2026-12-25; skills: 9.
+- https://github.com/twilio/ai
+  Messaging and voice. License: MIT; last change 2026-12-21; skills: 57.
+- https://github.com/brave/brave-search-skills
+  Web search. License: MIT; last change 2026-12-07; skills: 13.
+- https://github.com/tavily-ai/skills
+  Web research. License: MIT; last change 2026-12-03; skills: 6.
+- https://github.com/ChromeDevTools/chrome-devtools-mcp
+  Browser debugging. License: BSD; last change 2026-12-25; skills: 8.
+- https://github.com/microsoft/playwright-cli
+  Browser automation. License: Apache-2.0; last change 2026-12-21; skills: 2.
+- https://github.com/GoogleChrome/modern-web-guidance
+  Modern web practice. License: Apache-2.0; last change 2026-12-14; skills: 2.
+
+Templates, effects and editing tools: see docs/creative-toolkit.md in the repository.
