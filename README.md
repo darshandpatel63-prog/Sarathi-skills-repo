@@ -12,6 +12,8 @@ A portable library of AI-agent skills for developers, creators, students, resear
 - [Languages](skills/programming-languages/references/languages.md)
 - [External repositories with descriptions](SOURCES.md)
 - [Creative toolkit: templates, effects, sound, tools](docs/creative-toolkit.md)
+- [Using with any AI](docs/using-with-any-ai.md)
+- [Motion graphics](skills/motion-graphics/SKILL.md)
 - [Getting started](docs/getting-started.md)
 - [License](LICENSE.md), [Notice](NOTICE), [Privacy](PRIVACY.md), [Terms](TERMS.md), [Security](SECURITY.md)
 

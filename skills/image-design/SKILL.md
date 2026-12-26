@@ -25,3 +25,15 @@ Image, size, purpose. Ask only for what is missing.
 ## Safety
 - Ask before editing photos of real people.
 - Follow the user's permission mode. High-risk actions (delete, pay, upload private data, publish, run unreviewed code) always need a fresh yes.
+
+## Expert bar (must meet, or say which item was not met)
+- State size and color space.
+- Keep text inside safe margins with contrast at least 4.5 to 1.
+- Export master and delivery files.
+
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/anthropics/skills/tree/main/skills/canvas-design
+- https://github.com/lovell/sharp at commit `c9234b9b5c8a`
+

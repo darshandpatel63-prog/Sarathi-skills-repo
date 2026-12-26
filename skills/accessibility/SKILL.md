@@ -23,3 +23,14 @@ Content or app. Ask only for what is missing.
 ## Safety
 - Do not claim certification.
 - Follow the user's permission mode. High-risk actions (delete, pay, upload private data, publish, run unreviewed code) always need a fresh yes.
+
+## Expert bar (must meet, or say which item was not met)
+- Check against WCAG 2.2 AA criteria by name.
+- Keyboard and screen reader notes.
+- List untested items.
+
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/vercel-labs/agent-skills at commit `18e8440f8e9e`
+

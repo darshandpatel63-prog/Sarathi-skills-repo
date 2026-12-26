@@ -112,3 +112,8 @@ Ads integration, crash-reporting setup (Crashlytics/Sentry), security headers, r
 - `references/security-by-plan.md` - security level by plan/tier/app type; threat-modeling a plan
 - `references/ideas-and-extras.md` - ideas, improvements, things you can generate
 - `references/report-template.md` - report structure
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/trailofbits/skills at commit `c8b882174a4a`
+

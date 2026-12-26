@@ -27,3 +27,13 @@ Code or language name. Ask only for what is missing.
 
 ## Reference
 See [the language reference](references/languages.md) for toolchains and status.
+
+## Expert bar (must meet, or say which item was not met)
+- Use the language idioms and current stable version from official docs.
+- Compile or run the sample.
+
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/github/awesome-copilot at commit `72b50b3a8e37`
+

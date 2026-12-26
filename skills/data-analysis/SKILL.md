@@ -25,3 +25,15 @@ Dataset and question. Ask only for what is missing.
 ## Safety
 - Remove personal identifiers.
 - Follow the user's permission mode. High-risk actions (delete, pay, upload private data, publish, run unreviewed code) always need a fresh yes.
+
+## Expert bar (must meet, or say which item was not met)
+- Check missing values and outliers.
+- State uncertainty.
+- Do not claim causation from correlation.
+
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/K-Dense-AI/scientific-agent-skills at commit `e4e38c16181e`
+- https://github.com/posit-dev/skills at commit `2cacc6651c71`
+

@@ -24,3 +24,9 @@ Archive or files. Ask only for what is missing.
 ## Safety
 - Never execute extracted files without permission.
 - Follow the user's permission mode. High-risk actions (delete, pay, upload private data, publish, run unreviewed code) always need a fresh yes.
+
+## Expert bar (must meet, or say which item was not met)
+- List before extracting.
+- Reject absolute and parent paths.
+- Verify checksums.
+

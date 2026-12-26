@@ -2179,5 +2179,95 @@
   "last_commit": "2026-12-24",
   "copied": false,
   "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/greensock/GSAP",
+  "purpose": "GSAP animation library",
+  "group": "Motion graphics",
+  "license": "see repository",
+  "commit": "5e6c35ff8eedea12d4f229129def635277d8b0f2",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/juliangarnier/anime",
+  "purpose": "Anime.js animation library",
+  "group": "Motion graphics",
+  "license": "MIT",
+  "commit": "271ec6787976305647d63cb4d406a8b3ca4fe447",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/theatre-js/theatre",
+  "purpose": "Visual timeline editor",
+  "group": "Motion graphics",
+  "license": "Apache-2.0",
+  "commit": "6ea82b938ea49609489f6377ded693ccc6ee8f5b",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/pixijs/pixijs",
+  "purpose": "2D effects and particles",
+  "group": "Motion graphics",
+  "license": "MIT",
+  "commit": "faa85b9db4656c4cfcca7ad21a2d0049b18ff85b",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/mojs/mojs",
+  "purpose": "Motion graphics library",
+  "group": "Motion graphics",
+  "license": "MIT",
+  "commit": "0a9cf9a87dd5637e6fa770755e79048489bcf817",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/rive-app/rive-wasm",
+  "purpose": "Interactive animation runtime",
+  "group": "Motion graphics",
+  "license": "MIT",
+  "commit": "9703d57c3c1dc1d7c954a947f52c1164b5239937",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/LottieFiles/motion-design-skill",
+  "purpose": "Motion design skill",
+  "group": "Motion graphics",
+  "license": "MIT",
+  "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
+  "purpose": "Index of motion design skills",
+  "group": "Motion graphics",
+  "license": "see repository",
+  "commit": "ac77ce122b23f5cd900ef731721be4ff743e78fb",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/digitalsamba/claude-code-video-toolkit",
+  "purpose": "Video production toolkit with skills and templates",
+  "group": "Motion graphics",
+  "license": "MIT",
+  "commit": "8395c26aedc430ed3f9a73737b4c12833df27b6f",
+  "copied": false,
+  "review_level": "listed, not audited"
+ },
+ {
+  "url": "https://github.com/Razzshare102/video-skills",
+  "purpose": "Collection of video creation skills",
+  "group": "Motion graphics",
+  "license": "see repository",
+  "commit": "62a92a0d7dc2119cb12794d8b7b585c0f3bd0366",
+  "copied": false,
+  "review_level": "listed, not audited"
  }
 ]

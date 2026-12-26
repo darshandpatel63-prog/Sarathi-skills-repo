@@ -29,3 +29,15 @@ If a dedicated skill for the format is available (docx, pptx, xlsx, pdf), use it
 
 ## Reference
 See [the capability matrix](references/format-matrix.md) before promising support.
+
+## Expert bar (must meet, or say which item was not met)
+- Name the tool that will be used.
+- Reopen the output.
+- List what was lost.
+
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/microsoft/markitdown at commit `3ad018d01cdd`
+- https://github.com/docling-project/docling at commit `97a0c7a8d44d`
+

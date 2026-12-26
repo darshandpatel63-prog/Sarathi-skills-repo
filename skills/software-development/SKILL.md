@@ -26,3 +26,15 @@ Repository or requirements. Ask only for what is missing.
 ## Safety
 - Ask before destructive or external actions.
 - Follow the user's permission mode. High-risk actions (delete, pay, upload private data, publish, run unreviewed code) always need a fresh yes.
+
+## Expert bar (must meet, or say which item was not met)
+- Read existing code first.
+- Smallest change that solves it.
+- Run build and tests and show output.
+
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/obra/superpowers at commit `522986dabe61`
+- https://github.com/addyosmani/agent-skills at commit `702dac3bb228`
+

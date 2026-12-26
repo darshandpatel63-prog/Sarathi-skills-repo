@@ -27,3 +27,14 @@ The requested deliverable plus a note on what was verified and what was not.
 ## Safety
 - Safety-critical work needs a qualified engineer.
 - Follow the user's permission mode; high-risk actions always need a fresh yes.
+
+## Expert bar (must meet, or say which item was not met)
+- Carry units through.
+- Sanity check magnitude.
+- Give reproducible script.
+
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/K-Dense-AI/scientific-agent-skills at commit `e4e38c16181e`
+

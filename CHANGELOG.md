@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.0 (2026-12-26)
+- Added a motion graphics renderer and sound effect generator.
+- Added a mandatory source gate, consult script and source receipts.
+- Added an expert quality bar to skills and motion graphics sources.
+
 ## 2.2.0 (2026-12-26)
 - Added video-production, infographics-diagrams and creative-assets skills.
 - Added company skills and a creative toolkit of templates, effects, sound and editing tools.

@@ -48,3 +48,17 @@ ffmpeg -y -i a.mp4 -af loudnorm=I=-16:TP=-1.5:LRA=11 -c:v copy out.mp4
 ## Safety
 - Use only media and sounds the user has rights to.
 - Follow the user's permission mode; downloads and installs need approval.
+
+## Expert bar (must meet, or say which item was not met)
+- Hook in the first 2 seconds.
+- Cut on action or speech.
+- Music well below voice.
+- Export at the platform size.
+
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/browser-use/video-use at commit `43cfc5668335`
+- https://github.com/remotion-dev/skills at commit `2d814248b820`
+- https://github.com/heygen-com/hyperframes at commit `dd41524422f2`
+

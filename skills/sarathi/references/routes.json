@@ -1,0 +1,481 @@
+{
+ "accessibility": [
+  {
+   "url": "https://github.com/vercel-labs/agent-skills",
+   "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+  }
+ ],
+ "ai-agent-engineering": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder"
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain-skills",
+   "commit": "87f84f40e7d7954720e1fa7658054e7c3f8afd0f"
+  }
+ ],
+ "ai-ml-apps": [
+  {
+   "url": "https://github.com/huggingface/skills",
+   "commit": "a36995947892afcd42e27f168c9d9962f54ff273"
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain-skills",
+   "commit": "87f84f40e7d7954720e1fa7658054e7c3f8afd0f"
+  }
+ ],
+ "audio-podcast": [
+  {
+   "url": "https://github.com/elevenlabs/skills",
+   "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10"
+  },
+  {
+   "url": "https://github.com/SYSTRAN/faster-whisper",
+   "commit": "619594221564e7928c830db85773aa407a047dcc"
+  }
+ ],
+ "business-productivity": [
+  {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859"
+  }
+ ],
+ "catalog-builder": [
+  {
+   "url": "https://github.com/agentskills/agentskills",
+   "commit": "83021e2be457a9b6679148719c1f6074f0ad975e"
+  }
+ ],
+ "code-guardian": [
+  {
+   "url": "https://github.com/trailofbits/skills",
+   "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
+  }
+ ],
+ "code-review-security": [
+  {
+   "url": "https://github.com/trailofbits/skills",
+   "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
+  },
+  {
+   "url": "https://github.com/getsentry/skills",
+   "commit": "6bc9c0e69772c3511c424a063e78f396566927dd"
+  }
+ ],
+ "creative-assets": [
+  {
+   "url": "https://github.com/gl-transitions/gl-transitions",
+   "commit": "938f483816ad85bfb93d5ea20201e9be211f3d07"
+  },
+  {
+   "url": "https://github.com/google/fonts",
+   "commit": "d50d12f162efc7bde4ce60f64b03949c56c9f317"
+  }
+ ],
+ "data-analysis": [
+  {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d"
+  },
+  {
+   "url": "https://github.com/posit-dev/skills",
+   "commit": "2cacc6651c71834cdfa2055be63642c743669c2a"
+  }
+ ],
+ "database-sql": [
+  {
+   "url": "https://github.com/supabase/agent-skills",
+   "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7"
+  },
+  {
+   "url": "https://github.com/neondatabase/agent-skills",
+   "commit": "5f2ade383126f871c904c69c166b07026709302a"
+  }
+ ],
+ "devops-cloud": [
+  {
+   "url": "https://github.com/hashicorp/agent-skills",
+   "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f"
+  },
+  {
+   "url": "https://github.com/docker/skills",
+   "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739"
+  }
+ ],
+ "ebooks-publishing": [
+  {
+   "url": "https://github.com/jgm/pandoc",
+   "commit": "e83b819e210a4a2993a279f66d33de5454604f88"
+  },
+  {
+   "url": "https://github.com/quarto-dev/quarto-cli",
+   "commit": "37ceb08601595ed145b874270ced7a931048db1d"
+  }
+ ],
+ "elite-dev-studio": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+  },
+  {
+   "url": "https://github.com/vercel-labs/agent-skills",
+   "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+  }
+ ],
+ "entrepreneurship": [
+  {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859"
+  }
+ ],
+ "file-formats": [
+  {
+   "url": "https://github.com/microsoft/markitdown",
+   "commit": "3ad018d01cdd2227f8e0942c18b199df547503b5"
+  },
+  {
+   "url": "https://github.com/docling-project/docling",
+   "commit": "97a0c7a8d44d70c7a57103433ed3e74f0e2aa81a"
+  }
+ ],
+ "high-stakes-domains": [
+  {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859"
+  }
+ ],
+ "image-design": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design"
+  },
+  {
+   "url": "https://github.com/lovell/sharp",
+   "commit": "c9234b9b5c8a70b272a5468b008a2c86558039c0"
+  }
+ ],
+ "infographics-diagrams": [
+  {
+   "url": "https://github.com/antvis/Infographic",
+   "commit": "5e456896e2c9731c5f031a9a6b50c36eb856f585"
+  },
+  {
+   "url": "https://github.com/mermaid-js/mermaid",
+   "commit": "ef22d26f0e006097633e95145c004f625708b6da"
+  }
+ ],
+ "marketing-seo": [
+  {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+  }
+ ],
+ "mobile-app-development": [
+  {
+   "url": "https://github.com/expo/skills",
+   "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+  },
+  {
+   "url": "https://github.com/android/skills",
+   "commit": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0"
+  },
+  {
+   "url": "https://github.com/flutter/skills",
+   "commit": "4525385100af3536abbe04230bcf2fea265ae56d"
+  }
+ ],
+ "motion-graphics": [
+  {
+   "url": "https://github.com/heygen-com/hyperframes",
+   "commit": "dd41524422f2f87757c4c62f3abdcb7e1f415f0b"
+  },
+  {
+   "url": "https://github.com/remotion-dev/skills",
+   "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
+  },
+  {
+   "url": "https://github.com/greensock/gsap-skills",
+   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+  },
+  {
+   "url": "https://github.com/LottieFiles/motion-design-skill",
+   "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb"
+  }
+ ],
+ "office-administration": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms"
+  },
+  {
+   "url": "https://github.com/googleworkspace/cli",
+   "commit": "a03c82b813732736e64d62910fd98f48b01a40c7"
+  }
+ ],
+ "open-source-maintenance": [
+  {
+   "url": "https://github.com/github/awesome-copilot",
+   "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74"
+  }
+ ],
+ "pdf-workflows": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/pdf"
+  },
+  {
+   "url": "https://github.com/py-pdf/pypdf",
+   "commit": "4b6ca7cbc4ff90ddd5280053afe364cba9db25d9"
+  }
+ ],
+ "presentations": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/pptx"
+  },
+  {
+   "url": "https://github.com/slidevjs/slidev",
+   "commit": "d6246eaf5087668cffa4756c9efa723a64fe4e96"
+  }
+ ],
+ "programming-languages": [
+  {
+   "url": "https://github.com/github/awesome-copilot",
+   "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74"
+  }
+ ],
+ "real-game-builder": [
+  {
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "commit": "2edd54a2af7234030770e862b155057df79988be"
+  }
+ ],
+ "research-assistant": [
+  {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d"
+  },
+  {
+   "url": "https://github.com/Imbad0202/academic-research-skills",
+   "commit": "22623f0d5636759359528329d036a53e3dab0080"
+  }
+ ],
+ "scientific-engineering": [
+  {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d"
+  }
+ ],
+ "skill-builder": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+  },
+  {
+   "url": "https://github.com/agentskills/agentskills",
+   "commit": "83021e2be457a9b6679148719c1f6074f0ad975e"
+  }
+ ],
+ "skill-compatibility-adapter": [
+  {
+   "url": "https://github.com/agentskills/agentskills",
+   "commit": "83021e2be457a9b6679148719c1f6074f0ad975e"
+  },
+  {
+   "url": "https://github.com/openai/plugins",
+   "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3"
+  }
+ ],
+ "skill-deprecation-manager": [
+  {
+   "url": "https://github.com/agentskills/agentskills",
+   "commit": "83021e2be457a9b6679148719c1f6074f0ad975e"
+  }
+ ],
+ "skill-discovery": [
+  {
+   "url": "https://github.com/vercel-labs/skills",
+   "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802"
+  },
+  {
+   "url": "https://github.com/VoltAgent/awesome-agent-skills",
+   "commit": "ce4763dc3ae92b1b6d1afb95ac8fc3d3fcdabdad"
+  }
+ ],
+ "skill-importer": [
+  {
+   "url": "https://github.com/vercel-labs/skills",
+   "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802"
+  },
+  {
+   "url": "https://github.com/agentskills/agentskills",
+   "commit": "83021e2be457a9b6679148719c1f6074f0ad975e"
+  }
+ ],
+ "skill-manager": [
+  {
+   "url": "https://github.com/vercel-labs/skills",
+   "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802"
+  },
+  {
+   "url": "https://github.com/agentskills/agentskills",
+   "commit": "83021e2be457a9b6679148719c1f6074f0ad975e"
+  }
+ ],
+ "skill-quality-reviewer": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+  }
+ ],
+ "skill-repository-researcher": [
+  {
+   "url": "https://github.com/agentskills/agentskills",
+   "commit": "83021e2be457a9b6679148719c1f6074f0ad975e"
+  }
+ ],
+ "skill-security-auditor": [
+  {
+   "url": "https://github.com/trailofbits/skills",
+   "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
+  },
+  {
+   "url": "https://github.com/semgrep/skills",
+   "commit": "68177b8830f96cd9d10dacbb14dde2566360503d"
+  }
+ ],
+ "skill-updater": [
+  {
+   "url": "https://github.com/vercel-labs/skills",
+   "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802"
+  }
+ ],
+ "skill-validator": [
+  {
+   "url": "https://github.com/agentskills/agentskills",
+   "commit": "83021e2be457a9b6679148719c1f6074f0ad975e"
+  }
+ ],
+ "software-development": [
+  {
+   "url": "https://github.com/obra/superpowers",
+   "commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
+  },
+  {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  }
+ ],
+ "spreadsheet-data": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
+  },
+  {
+   "url": "https://github.com/jmcnamara/XlsxWriter",
+   "commit": "6cb4444f8b38c2fe0a8b7668bb7e94d8f57113b3"
+  }
+ ],
+ "study-coach": [
+  {
+   "url": "https://github.com/GarethManning/claude-education-skills",
+   "commit": "17b648edd3aeab085f3cae80c5c0d769b71cf7c1"
+  }
+ ],
+ "teaching-design": [
+  {
+   "url": "https://github.com/GarethManning/claude-education-skills",
+   "commit": "17b648edd3aeab085f3cae80c5c0d769b71cf7c1"
+  }
+ ],
+ "testing-debugging": [
+  {
+   "url": "https://github.com/obra/superpowers",
+   "commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
+  },
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing"
+  }
+ ],
+ "text-and-structured-data": [
+  {
+   "url": "https://github.com/jgm/pandoc",
+   "commit": "e83b819e210a4a2993a279f66d33de5454604f88"
+  },
+  {
+   "url": "https://github.com/microsoft/markitdown",
+   "commit": "3ad018d01cdd2227f8e0942c18b199df547503b5"
+  }
+ ],
+ "three-d-cad": [
+  {
+   "url": "https://github.com/cloudai-x/threejs-skills",
+   "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6"
+  },
+  {
+   "url": "https://github.com/blender/blender",
+   "commit": "322b32c6356a3eb85a78b3a3d7151f6478610f55"
+  }
+ ],
+ "translation-localization": [
+  {
+   "url": "https://github.com/github/awesome-copilot",
+   "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74"
+  }
+ ],
+ "ultra-secure-app-builder": [
+  {
+   "url": "https://github.com/trailofbits/skills",
+   "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
+  },
+  {
+   "url": "https://github.com/expo/skills",
+   "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+  }
+ ],
+ "video-production": [
+  {
+   "url": "https://github.com/browser-use/video-use",
+   "commit": "43cfc566833548093455c9d4a46bd69913b7e552"
+  },
+  {
+   "url": "https://github.com/remotion-dev/skills",
+   "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
+  },
+  {
+   "url": "https://github.com/heygen-com/hyperframes",
+   "commit": "dd41524422f2f87757c4c62f3abdcb7e1f415f0b"
+  }
+ ],
+ "video-subtitles": [
+  {
+   "url": "https://github.com/digitalsamba/claude-code-video-toolkit",
+   "commit": "8395c26aedc430ed3f9a73737b4c12833df27b6f"
+  },
+  {
+   "url": "https://github.com/m-bain/whisperX",
+   "commit": "46a4714dd56f39ff83c037dd63680abfcd287178"
+  }
+ ],
+ "web-ui-design": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+  },
+  {
+   "url": "https://github.com/vercel-labs/agent-skills",
+   "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+  }
+ ],
+ "word-documents": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/docx"
+  },
+  {
+   "url": "https://github.com/python-openxml/python-docx",
+   "commit": "e45454602b53e8e572b179ccf1c91093ec9f4ed7"
+  }
+ ],
+ "writing-editing": [
+  {
+   "url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring"
+  }
+ ],
+ "sarathi": [
+  {
+   "url": "https://github.com/vercel-labs/skills",
+   "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802"
+  }
+ ]
+}

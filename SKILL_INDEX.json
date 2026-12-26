@@ -154,6 +154,13 @@
   "status": "structure-validated, behavior not tested"
  },
  {
+  "id": "motion-graphics",
+  "category": "files",
+  "description": "Create animated titles, lower thirds, kinetic text, animated charts, counters, intros and sound effects, and render real video files. Use for motion graphics, animation, reels, explainers and intros.",
+  "path": "skills/motion-graphics/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
   "id": "office-administration",
   "category": "writing-learning-work",
   "description": "Handle office work such as minutes, mail merge, schedules, forms and records.",

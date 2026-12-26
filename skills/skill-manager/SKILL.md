@@ -33,3 +33,15 @@ Conflicting instructions, license interpretation, dependency safety and behavior
 
 ## Folders
 Claude Code .claude/skills; Codex, Gemini CLI, Copilot .agents/skills; see the repository file docs/platform-compatibility.md for others.
+
+## Expert bar (must meet, or say which item was not met)
+- Preview before change.
+- Record source and commit.
+- Confirm the result with list.
+
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/vercel-labs/skills at commit `cf40f6eb937e`
+- https://github.com/agentskills/agentskills at commit `83021e2be457`
+

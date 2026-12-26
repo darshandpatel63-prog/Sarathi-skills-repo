@@ -349,3 +349,26 @@ Links only. Checked 2026-12-26 by cloning file listings: existence, commit, root
   Modern web practice. License: Apache-2.0; last change 2026-12-14; skills: 2.
 
 Templates, effects and editing tools: see docs/creative-toolkit.md in the repository.
+
+## Motion graphics
+
+- https://github.com/greensock/GSAP
+  GSAP animation library. License: see repository; last change 2026-11-03.
+- https://github.com/juliangarnier/anime
+  Anime.js animation library. License: MIT; last change 2026-12-16.
+- https://github.com/theatre-js/theatre
+  Visual timeline editor. License: Apache-2.0; last change 2024-04-11.
+- https://github.com/pixijs/pixijs
+  2D effects and particles. License: MIT; last change 2026-12-18.
+- https://github.com/mojs/mojs
+  Motion graphics library. License: MIT; last change 2026-04-14.
+- https://github.com/rive-app/rive-wasm
+  Interactive animation runtime. License: MIT; last change 2026-12-26.
+- https://github.com/LottieFiles/motion-design-skill
+  Motion design skill. License: MIT; last change 2026-11-19.
+- https://github.com/frankxai/awesome-motion-design-agent-skills
+  Index of motion design skills. License: see repository; last change 2026-12-25.
+- https://github.com/digitalsamba/claude-code-video-toolkit
+  Video production toolkit with skills and templates. License: MIT; last change 2026-12-25.
+- https://github.com/Razzshare102/video-skills
+  Collection of video creation skills. License: see repository; last change 2026-12-23.

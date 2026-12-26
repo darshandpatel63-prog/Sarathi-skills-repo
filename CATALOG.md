@@ -1,4 +1,4 @@
-# Catalog (56 skills)
+# Catalog (57 skills)
 
 External sources: [SOURCES.md](SOURCES.md)
 
@@ -24,6 +24,7 @@ External sources: [SOURCES.md](SOURCES.md)
 - [ebooks-publishing](skills/ebooks-publishing/SKILL.md): Prepare epub, LaTeX, Typst and print-ready publications.
 - [image-design](skills/image-design/SKILL.md): Inspect, resize, retouch, convert and design PNG, JPEG, WebP, GIF, TIFF and SVG.
 - [infographics-diagrams](skills/infographics-diagrams/SKILL.md): Create infographics, charts, flowcharts and diagrams with accurate data.
+- [motion-graphics](skills/motion-graphics/SKILL.md): Create animated titles, lower thirds, kinetic text, animated charts, counters, intros and sound effects, and render real video files. Use for motion graphics, animation, reels, explainers and intros.
 - [pdf-workflows](skills/pdf-workflows/SKILL.md): Read, create, merge, split, fill, OCR, redact and validate PDF files.
 - [presentations](skills/presentations/SKILL.md): Create, edit, redesign and check pptx, ppt and odp presentations.
 - [spreadsheet-data](skills/spreadsheet-data/SKILL.md): Read, create, edit and clean xlsx, xls, xlsm, ods, csv and tsv files with formulas and charts.

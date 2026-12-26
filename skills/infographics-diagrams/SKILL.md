@@ -25,3 +25,15 @@ Goal, audience, size or duration, brand assets and intended use (personal or com
 ## Safety
 - Never invent data or distort axes.
 - Follow the user's permission mode; downloads and installs need approval.
+
+## Expert bar (must meet, or say which item was not met)
+- One takeaway as title.
+- Axes from zero for bars.
+- Source line included.
+
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/antvis/Infographic at commit `5e456896e2c9`
+- https://github.com/mermaid-js/mermaid at commit `ef22d26f0e00`
+

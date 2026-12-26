@@ -22,6 +22,7 @@
 - infographics-diagrams
 - marketing-seo
 - mobile-app-development
+- motion-graphics
 - office-administration
 - open-source-maintenance
 - pdf-workflows

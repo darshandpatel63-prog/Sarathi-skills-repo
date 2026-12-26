@@ -376,3 +376,8 @@ These cover gaps that commonly derail real game builds. Keep them lightweight; t
 4. Test, red-team, fix, re-test only what changed (rules 22, 23, 31).
 5. Release build, store readiness, asset/license record (rules 24, 26, 7).
 6. Final deliverable with evidence and exact remaining issues (rules 30, 39).
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/gamedev-skills/awesome-gamedev-agent-skills at commit `2edd54a2af72`
+

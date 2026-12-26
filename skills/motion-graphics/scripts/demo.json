@@ -1,0 +1,6 @@
+{"size":[720,1280],"fps":30,"theme":"midnight","scenes":[
+{"type":"title","text":"Sarathi Skills","sub":"Motion graphics demo","seconds":2.5},
+{"type":"kinetic","text":"Ask Verify Create","seconds":1.5},
+{"type":"bars","text":"Sample data","data":[["A",40],["B",75],["C",120]],"seconds":3},
+{"type":"counter","value":56,"text":"skills and counting","seconds":2},
+{"type":"lower_third","text":"Your Name","sub":"Your role","seconds":2.5}]}

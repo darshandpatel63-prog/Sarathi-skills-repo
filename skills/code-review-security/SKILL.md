@@ -23,3 +23,15 @@ Diff or project you own. Ask only for what is missing.
 ## Safety
 - Defensive work on authorised code only.
 - Follow the user's permission mode. High-risk actions (delete, pay, upload private data, publish, run unreviewed code) always need a fresh yes.
+
+## Expert bar (must meet, or say which item was not met)
+- Check authorisation, injection, secrets and dependencies.
+- Rank severity.
+- Give a concrete fix.
+
+
+## Required sources (mandatory, not optional)
+Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
+- https://github.com/trailofbits/skills at commit `c8b882174a4a`
+- https://github.com/getsentry/skills at commit `6bc9c0e69772`
+
