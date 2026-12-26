@@ -1,0 +1,23 @@
+{
+  "name": "sarathi-skills",
+  "owner": {
+    "name": "sarathi-skills owner"
+  },
+  "plugins": [
+    {
+      "name": "sarathi",
+      "source": "./",
+      "description": "Skill router plus bundled skills",
+      "strict": false,
+      "skills": [
+        "./skills/code-guardian",
+        "./skills/elite-dev-studio",
+        "./skills/file-formats",
+        "./skills/real-game-builder",
+        "./skills/sarathi",
+        "./skills/skill-manager",
+        "./skills/ultra-secure-app-builder"
+      ]
+    }
+  ]
+}
