@@ -4,8 +4,8 @@ No platform was tested by running a skill in it. Paths come from the sources lis
 
 | Agent | Project folder | User folder | Install | Source | Evidence |
 |---|---|---|---|---|---|
-| Claude Code | .claude/skills | ~/.claude/skills | /plugin marketplace add, or copy folders | https://code.claude.com/docs/en/skills | not re-checked in this audit |
-| Claude apps | upload in settings | upload in settings | ZIP one skill folder | https://claude.com | not re-checked; availability depends on plan |
+| Claude Code | .claude/skills | ~/.claude/skills | /plugin marketplace add, or copy folders | https://code.claude.com/docs/en/skills | not independently verified |
+| Claude apps | upload in settings | upload in settings | ZIP one skill folder | https://claude.com | not independently verified; availability depends on plan |
 | OpenAI Codex | .agents/skills | ~/.agents/skills | copy folders | https://developers.openai.com/codex/skills | official page seen; it says descriptions may be omitted from the initial list from CLI 0.176.0 |
 | Gemini CLI | .gemini/skills or .agents/skills | ~/.gemini/skills or ~/.agents/skills | gemini skills install <repo> --path skills/<name> | https://geminicli.com/docs/cli/skills/ | official page seen |
 | GitHub Copilot | .github/skills, .claude/skills or .agents/skills | ~/.copilot/skills or ~/.agents/skills | copy folders; support depends on surface | https://docs.github.com/en/copilot/concepts/customizations/agent-skills | official pages seen |

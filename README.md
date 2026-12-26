@@ -10,7 +10,6 @@ A portable library of AI-agent skills for developers, creators, students, resear
 - [Skill manager guide](SKILL_MANAGER_GUIDE.md)
 - [File formats](docs/file-format-matrix.md)
 - [Languages](skills/programming-languages/references/languages.md)
-- [Audit](AUDIT_REPORT.md)
 - [External repositories with descriptions](SOURCES.md)
 - [Getting started](docs/getting-started.md)
 - [License](LICENSE), [Notice](NOTICE), [Privacy](PRIVACY.md), [Terms](TERMS.md), [Security](SECURITY.md)

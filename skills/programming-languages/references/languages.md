@@ -1,6 +1,6 @@
 # Language reference
 
-Status: **smoke** means a minimal program ran in the build sandbox on 2026-12-26; this is not a test of the skill or ecosystem. **doc** means guidance only. Unlisted languages are handled by researching official documentation. Confirm current tool names and versions before use.
+Status: **smoke** means a minimal program ran in a test environment on 2026-12-26; this is not a test of the skill or ecosystem. **doc** means guidance only. Unlisted languages are handled by researching official documentation. Confirm current tool names and versions before use.
 
 | Language | Toolchain | Packages | Test | Lint or format | Status |
 |---|---|---|---|---|---|
