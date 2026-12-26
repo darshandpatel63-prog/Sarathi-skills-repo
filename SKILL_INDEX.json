@@ -7,6 +7,13 @@
   "status": "structure-validated, behavior not tested"
  },
  {
+  "id": "ai-agent-engineering",
+  "category": "development",
+  "description": "Design AI agents, tool use, MCP servers, retrieval and evaluations. Use when building agent systems.",
+  "path": "skills/ai-agent-engineering/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
   "id": "ai-ml-apps",
   "category": "development",
   "description": "Build and evaluate AI applications, retrieval and data pipelines.",
@@ -91,6 +98,13 @@
   "status": "structure-validated, behavior not tested"
  },
  {
+  "id": "entrepreneurship",
+  "category": "writing-learning-work",
+  "description": "Validate business ideas, model costs and prepare plans or pitches.",
+  "path": "skills/entrepreneurship/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
   "id": "file-formats",
   "category": "router-and-bundled",
   "description": "Read, create, edit and convert files such as docx, pptx, xlsx, csv, pdf, txt, md, html, json, xml, yaml, epub, odt, images, audio, video, zip, code and notebooks. Use for any file task.",
@@ -109,6 +123,34 @@
   "category": "files",
   "description": "Inspect, resize, retouch, convert and design PNG, JPEG, WebP, GIF, TIFF and SVG.",
   "path": "skills/image-design/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "marketing-seo",
+  "category": "writing-learning-work",
+  "description": "Plan marketing, SEO, content calendars and campaign measurement.",
+  "path": "skills/marketing-seo/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "mobile-app-development",
+  "category": "development",
+  "description": "Build, test and release Android and iOS apps, native or cross platform. Use for mobile features, builds and store readiness.",
+  "path": "skills/mobile-app-development/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "office-administration",
+  "category": "writing-learning-work",
+  "description": "Handle office work such as minutes, mail merge, schedules, forms and records.",
+  "path": "skills/office-administration/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
+  "id": "open-source-maintenance",
+  "category": "development",
+  "description": "Maintain open-source projects: issues, reviews, releases, licences and contributor docs.",
+  "path": "skills/open-source-maintenance/SKILL.md",
   "status": "structure-validated, behavior not tested"
  },
  {
@@ -154,6 +196,13 @@
   "status": "structure-validated, behavior not tested"
  },
  {
+  "id": "scientific-engineering",
+  "category": "writing-learning-work",
+  "description": "Support engineering and scientific calculations, simulations and technical reports.",
+  "path": "skills/scientific-engineering/SKILL.md",
+  "status": "structure-validated, behavior not tested"
+ },
+ {
   "id": "skill-builder",
   "category": "management",
   "description": "Create a new skill when no suitable one exists. Use for workflow gaps.",
@@ -190,8 +239,8 @@
  },
  {
   "id": "skill-manager",
-  "category": "router-and-bundled",
-  "description": "List, install, update, remove, audit and troubleshoot agent skills for Claude, Codex, Gemini CLI, Cursor, Copilot and other agents. Use whenever the user wants to manage skills or when two skills conflict.",
+  "category": "management",
+  "description": "List, search, inspect, install, compare, update, disable, remove, roll back, validate and report Agent Skills. Use whenever the user wants to manage skills or when skills conflict.",
   "path": "skills/skill-manager/SKILL.md",
   "status": "structure-validated, behavior not tested"
  },

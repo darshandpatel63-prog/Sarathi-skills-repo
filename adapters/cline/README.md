@@ -1,6 +1,8 @@
-# cline
+# Cline
 
-- Status: planned (not tested on this host)
-- Skill folder: check official docs
-- Entry: Point the agent to START_HERE.md
-- Confirm current official documentation before relying on this.
+- Project folder: .cline/skills
+- User folder: ~/.cline/skills
+- Install: copy folders
+- Source: https://github.com/cline/skills
+- Evidence: vendor repository
+- Loading tested: no

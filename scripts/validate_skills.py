@@ -8,6 +8,8 @@ for d in sorted((root/'skills').iterdir()):
     n=m.get('name',''); desc=m.get('description','')
     if n!=d.name or len(n)>64 or not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*',n): errors.append(f'{d.name}: bad name')
     if not desc or len(desc)>1024: errors.append(f'{d.name}: bad description')
+    for ref in re.findall(r'\]\(((?:references|scripts|assets)/[^)#]+)\)',f.read_text()):
+        if not (d/ref).exists(): errors.append(f'{d.name}: missing {ref}')
     for p in d.rglob('*.py'):
         try: ast.parse(p.read_text())
         except SyntaxError as e: errors.append(f'{p.relative_to(root)}: {e}')

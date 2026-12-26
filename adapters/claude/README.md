@@ -1,6 +1,8 @@
-# claude
+# Claude Code
 
-- Status: planned (not tested on this host)
-- Skill folder: .claude/skills
-- Entry: /plugin marketplace add darshandpatel63-prog/Sarathi-skills-repo
-- Confirm current official documentation before relying on this.
+- Project folder: .claude/skills
+- User folder: ~/.claude/skills
+- Install: /plugin marketplace add, or copy folders
+- Source: https://code.claude.com/docs/en/skills
+- Evidence: not re-checked in this audit
+- Loading tested: no

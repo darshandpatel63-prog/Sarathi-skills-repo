@@ -1,6 +1,8 @@
-# gemini
+# Gemini CLI
 
-- Status: planned (not tested on this host)
-- Skill folder: .agents/skills or .gemini/skills
-- Entry: GEMINI.md is included
-- Confirm current official documentation before relying on this.
+- Project folder: .gemini/skills or .agents/skills
+- User folder: ~/.gemini/skills or ~/.agents/skills
+- Install: gemini skills install <repo> --path skills/<name>
+- Source: https://geminicli.com/docs/cli/skills/
+- Evidence: official page seen
+- Loading tested: no

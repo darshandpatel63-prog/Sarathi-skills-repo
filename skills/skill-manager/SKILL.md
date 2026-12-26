@@ -1,25 +1,35 @@
 ---
 name: skill-manager
-description: List, install, update, remove, audit and troubleshoot agent skills for Claude, Codex, Gemini CLI, Cursor, Copilot and other agents. Use whenever the user wants to manage skills or when two skills conflict.
+description: List, search, inspect, install, compare, update, disable, remove, roll back, validate and report Agent Skills. Use whenever the user wants to manage skills or when skills conflict.
+metadata:
+  category: management
+  version: "2.0"
 ---
 
-# Skill manager
+# Skill Manager
 
-## Folders (confirm in the agent's current docs)
-| Agent | Project folder | User folder |
-|---|---|---|
-| Claude Code | .claude/skills | ~/.claude/skills |
-| Codex, Gemini CLI | .agents/skills | ~/.agents/skills |
-| Cursor | .cursor/skills | ~/.cursor/skills |
-| GitHub Copilot | .github/skills | agent specific |
+## Automated
+Run `python scripts/skill_manager.py --dir <skills folder> <command>` from this skill folder. Needs Python 3.9+ and git for remote sources.
 
-Chat apps: upload one skill folder as a ZIP in the app's skill settings, if the app supports it.
+| Command | Effect |
+|---|---|
+| list, search TEXT | Show installed skills; search this library |
+| inspect SOURCE --path P --ref COMMIT | Show files, license, dependency files and risk patterns |
+| install ... --yes | Copy one skill and record source, commit and date |
+| compare NAME, update NAME --yes | Diff against upstream; update with backup |
+| disable, enable, remove, rollback NAME --yes | Reversible lifecycle actions |
+| duplicates, validate, inventory, report | Checks and reports |
 
-## Actions (each change needs the user's permission)
-- List: show name, source, commit, what it is for.
-- Install: one skill, not a whole collection. Read SKILL.md and scripts first. `npx skills add owner/repo` works for many agents.
-- Record: keep `skills-installed.md` with name, repo, commit, date, folder.
-- Update: show the diff from the recorded commit, then ask.
-- Remove: delete only that skill's folder and its record.
-- Audit: flag shell piping, secret access, uploads, deletes, paid APIs, licence limits.
-- Conflicts: if two skills give different instructions, keep one active and tell the user.
+Without --yes, changing commands only preview.
+
+## Manual (agent judgement)
+Conflicting instructions, license interpretation, dependency safety and behavior testing are not automated. Pattern findings are hints, not a security audit.
+
+## Rules
+1. Read the inspect output and the files before asking to install.
+2. Get explicit approval before adding --yes, and for anything destructive, external, paid, publishing or privacy-sensitive.
+3. Never run scripts from a new skill without reading them.
+4. Keep one of two conflicting skills active and tell the user.
+
+## Folders
+Claude Code .claude/skills; Codex, Gemini CLI, Copilot .agents/skills; see the repository file docs/platform-compatibility.md for others.

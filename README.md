@@ -6,6 +6,11 @@ A portable library of AI-agent skills for developers, creators, students, resear
 
 - [Start here and permission modes](START_HERE.md)
 - [Skill catalog](CATALOG.md)
+- [Platform compatibility](COMPATIBILITY.md)
+- [Skill manager guide](SKILL_MANAGER_GUIDE.md)
+- [File formats](docs/file-format-matrix.md)
+- [Languages](skills/programming-languages/references/languages.md)
+- [Audit](AUDIT_REPORT.md)
 - [External repositories with descriptions](SOURCES.md)
 - [Getting started](docs/getting-started.md)
 - [License](LICENSE), [Notice](NOTICE), [Privacy](PRIVACY.md), [Terms](TERMS.md), [Security](SECURITY.md)
@@ -22,6 +27,7 @@ Claude apps: upload one skill folder as a ZIP in the skill settings.
 python scripts/validate_skills.py
 python scripts/build_catalog.py
 python scripts/check_links.py
+python scripts/check_external_links.py
 python -m unittest discover tests
 ```
 Scripts need PyYAML; tests need python-docx, openpyxl, python-pptx, pypdf and reportlab.

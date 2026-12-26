@@ -9,7 +9,8 @@ Read this file before using anything in this repository.
 5. Read the chosen SKILL.md fully before acting.
 6. Apply the permission rules below.
 7. Verify the result and report what was done, installed and skipped.
-8. Read PRIVACY.md and TERMS.md if the user asks about data or responsibility.
+8. To manage skills use skills/skill-manager. Check docs/file-format-matrix.md before promising file support.
+9. Read PRIVACY.md and TERMS.md if the user asks about data or responsibility.
 
 # Permission rules
 

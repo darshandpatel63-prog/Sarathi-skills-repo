@@ -1,6 +1,7 @@
 # Local skills
 
 - accessibility
+- ai-agent-engineering
 - ai-ml-apps
 - archives
 - audio-podcast
@@ -13,15 +14,21 @@
 - devops-cloud
 - ebooks-publishing
 - elite-dev-studio
+- entrepreneurship
 - file-formats
 - high-stakes-domains
 - image-design
+- marketing-seo
+- mobile-app-development
+- office-administration
+- open-source-maintenance
 - pdf-workflows
 - presentations
 - programming-languages
 - real-game-builder
 - research-assistant
 - sarathi
+- scientific-engineering
 - skill-builder
 - skill-compatibility-adapter
 - skill-deprecation-manager

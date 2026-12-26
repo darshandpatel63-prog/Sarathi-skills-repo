@@ -1,6 +1,8 @@
-# github-copilot
+# GitHub Copilot
 
-- Status: planned (not tested on this host)
-- Skill folder: .github/skills
-- Entry: .github/copilot-instructions.md is included
-- Confirm current official documentation before relying on this.
+- Project folder: .github/skills, .claude/skills or .agents/skills
+- User folder: ~/.copilot/skills or ~/.agents/skills
+- Install: copy folders; support depends on surface
+- Source: https://docs.github.com/en/copilot/concepts/customizations/agent-skills
+- Evidence: official pages seen
+- Loading tested: no

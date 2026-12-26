@@ -24,3 +24,6 @@ Code or language name. Ask only for what is missing.
 ## Safety
 - Never switch language without permission.
 - Follow the user's permission mode. High-risk actions (delete, pay, upload private data, publish, run unreviewed code) always need a fresh yes.
+
+## Reference
+See [the language reference](references/languages.md) for toolchains and status.

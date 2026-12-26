@@ -1,6 +1,8 @@
-# windsurf
+# Windsurf
 
-- Status: planned (not tested on this host)
-- Skill folder: check official docs
-- Entry: Point the agent to START_HERE.md
-- Confirm current official documentation before relying on this.
+- Project folder: .windsurf/skills (some sources say .devin/skills)
+- User folder: ~/.codeium/windsurf/skills
+- Install: copy folders
+- Source: https://github.com/vercel-labs/skills
+- Evidence: third-party sources disagree; check official docs
+- Loading tested: no

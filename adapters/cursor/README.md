@@ -1,6 +1,8 @@
-# cursor
+# Cursor
 
-- Status: planned (not tested on this host)
-- Skill folder: .cursor/skills
-- Entry: .cursor/rules/sarathi.mdc is included
-- Confirm current official documentation before relying on this.
+- Project folder: .cursor/skills
+- User folder: ~/.cursor/skills
+- Install: copy folders
+- Source: https://github.com/vercel-labs/skills
+- Evidence: third-party source only
+- Loading tested: no

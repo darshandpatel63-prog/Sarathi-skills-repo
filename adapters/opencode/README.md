@@ -1,6 +1,8 @@
-# opencode
+# OpenCode
 
-- Status: planned (not tested on this host)
-- Skill folder: check official docs
-- Entry: AGENTS.md is included
-- Confirm current official documentation before relying on this.
+- Project folder: .opencode/skills
+- User folder: ~/.config/opencode/skills
+- Install: copy folders
+- Source: https://github.com/vercel-labs/skills
+- Evidence: third-party source only
+- Loading tested: no

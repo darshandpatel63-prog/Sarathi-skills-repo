@@ -1,13 +1,16 @@
-# Catalog (46 skills)
+# Catalog (53 skills)
 
 External sources: [SOURCES.md](SOURCES.md)
 
 ## development
 
+- [ai-agent-engineering](skills/ai-agent-engineering/SKILL.md): Design AI agents, tool use, MCP servers, retrieval and evaluations. Use when building agent systems.
 - [ai-ml-apps](skills/ai-ml-apps/SKILL.md): Build and evaluate AI applications, retrieval and data pipelines.
 - [code-review-security](skills/code-review-security/SKILL.md): Review code for bugs, security and privacy problems.
 - [database-sql](skills/database-sql/SKILL.md): Design schemas, write queries and migrate databases.
 - [devops-cloud](skills/devops-cloud/SKILL.md): CI/CD, containers, infrastructure as code, deployment and incidents.
+- [mobile-app-development](skills/mobile-app-development/SKILL.md): Build, test and release Android and iOS apps, native or cross platform. Use for mobile features, builds and store readiness.
+- [open-source-maintenance](skills/open-source-maintenance/SKILL.md): Maintain open-source projects: issues, reviews, releases, licences and contributor docs.
 - [programming-languages](skills/programming-languages/SKILL.md): Work in any programming language, including rare and domain-specific ones.
 - [software-development](skills/software-development/SKILL.md): Plan, implement, refactor and document software in any stack.
 - [testing-debugging](skills/testing-debugging/SKILL.md): Reproduce, diagnose and fix bugs; write unit to end-to-end tests.
@@ -35,6 +38,7 @@ External sources: [SOURCES.md](SOURCES.md)
 - [skill-deprecation-manager](skills/skill-deprecation-manager/SKILL.md): Mark outdated or unsafe skills and point to replacements.
 - [skill-discovery](skills/skill-discovery/SKILL.md): Find existing skills for a task and compare them. Use when no installed skill fits or the user asks which skill to use.
 - [skill-importer](skills/skill-importer/SKILL.md): Import selected, reviewed skills while keeping license and attribution. Use after a source review.
+- [skill-manager](skills/skill-manager/SKILL.md): List, search, inspect, install, compare, update, disable, remove, roll back, validate and report Agent Skills. Use whenever the user wants to manage skills or when skills conflict.
 - [skill-quality-reviewer](skills/skill-quality-reviewer/SKILL.md): Review a skill for clarity, trigger accuracy, correctness and output quality.
 - [skill-repository-researcher](skills/skill-repository-researcher/SKILL.md): Review a repository or skill folder for provenance, license, maintenance, quality and security before it is trusted.
 - [skill-security-auditor](skills/skill-security-auditor/SKILL.md): Audit skills and dependencies for prompt injection, unsafe commands, secret access and data exfiltration.
@@ -48,7 +52,6 @@ External sources: [SOURCES.md](SOURCES.md)
 - [file-formats](skills/file-formats/SKILL.md): Read, create, edit and convert files such as docx, pptx, xlsx, csv, pdf, txt, md, html, json, xml, yaml, epub, odt, images, audio, video, zip, code and notebooks. Use for any file task.
 - [real-game-builder](skills/real-game-builder/SKILL.md): Build real, installable games (Android APK/AAB, iOS, Windows/macOS/Linux, console, cross-platform) using the right engine (Unity, Unreal, Godot, native/custom) instead of web apps. Use this skill whenever the user asks t
 - [sarathi](skills/sarathi/SKILL.md): Main skill router and safe installer. Use at the start of any task to choose the right skill, ask needed questions and get permission.
-- [skill-manager](skills/skill-manager/SKILL.md): List, install, update, remove, audit and troubleshoot agent skills for Claude, Codex, Gemini CLI, Cursor, Copilot and other agents. Use whenever the user wants to manage skills or when two skills conflict.
 - [ultra-secure-app-builder](skills/ultra-secure-app-builder/SKILL.md): Build complete, secure, ultra-premium native APPS for Android, iOS, Windows, macOS, Linux and other systems the user chooses (one shared codebase when practical). Plans the whole project in BLUEPRINT.md first, researches
 
 ## writing-learning-work
@@ -56,8 +59,12 @@ External sources: [SOURCES.md](SOURCES.md)
 - [accessibility](skills/accessibility/SKILL.md): Check and improve documents, apps and media for accessibility.
 - [business-productivity](skills/business-productivity/SKILL.md): Plan projects, meetings, processes, budgets and customer messages.
 - [data-analysis](skills/data-analysis/SKILL.md): Explore, model and visualise data reproducibly.
+- [entrepreneurship](skills/entrepreneurship/SKILL.md): Validate business ideas, model costs and prepare plans or pitches.
 - [high-stakes-domains](skills/high-stakes-domains/SKILL.md): Extra safeguards for health, legal, financial and safety topics.
+- [marketing-seo](skills/marketing-seo/SKILL.md): Plan marketing, SEO, content calendars and campaign measurement.
+- [office-administration](skills/office-administration/SKILL.md): Handle office work such as minutes, mail merge, schedules, forms and records.
 - [research-assistant](skills/research-assistant/SKILL.md): Plan research, search literature, evaluate sources and manage citations.
+- [scientific-engineering](skills/scientific-engineering/SKILL.md): Support engineering and scientific calculations, simulations and technical reports.
 - [study-coach](skills/study-coach/SKILL.md): Explain topics, make revision plans, flashcards and practice questions for students.
 - [teaching-design](skills/teaching-design/SKILL.md): Design lessons, assignments and rubrics for educators.
 - [translation-localization](skills/translation-localization/SKILL.md): Translate and localise text, dates, numbers and right-to-left layouts.
