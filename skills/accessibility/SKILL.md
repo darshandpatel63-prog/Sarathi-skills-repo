@@ -29,8 +29,8 @@ Content or app. Ask only for what is missing.
 - Keyboard and screen reader notes.
 - List untested items.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/vercel-labs/agent-skills (last scan: DO_NOT_INSTALL)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/vercel-labs/agent-skills at commit `18e8440f8e9e`
-
+More repositories and templates: the "Web and interface design" section (sections/web-and-ui-design/README.md in the Sarathi repository).

@@ -32,9 +32,9 @@ PDF or source content, goal. Ask only for what is missing.
 - Embed fonts.
 - Check reading order and bookmarks for long files.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/py-pdf/pypdf (last scan: NOT SCANNED)
+- https://github.com/anthropics/skills/tree/main/skills/pdf (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/anthropics/skills/tree/main/skills/pdf
-- https://github.com/py-pdf/pypdf at commit `4b6ca7cbc4ff`
-
+More repositories and templates: the "Documents, PDF, spreadsheets and slides" section (sections/documents-and-office/README.md in the Sarathi repository).

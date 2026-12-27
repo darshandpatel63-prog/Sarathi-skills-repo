@@ -31,9 +31,9 @@ Image, size, purpose. Ask only for what is missing.
 - Keep text inside safe margins with contrast at least 4.5 to 1.
 - Export master and delivery files.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/lovell/sharp (last scan: NOT SCANNED)
+- https://github.com/anthropics/skills/tree/main/skills/canvas-design (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/anthropics/skills/tree/main/skills/canvas-design
-- https://github.com/lovell/sharp at commit `c9234b9b5c8a`
-
+More repositories and templates: the "Images and graphics" section (sections/images-and-graphics/README.md in the Sarathi repository).

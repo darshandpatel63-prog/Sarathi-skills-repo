@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.0.0 (2026-12-27)
+- Reorganised into sections that keep skills and repositories together.
+- One main instruction file; repository use is required, behind the security gate.
+- consult.py now scans content and shows only SAFE results.
+
 ## 3.2.0 (2026-12-26)
 - Added HANDOVER.md and safe-skill-gate (SkillSpector).
 - Added 62 repositories from the project guide with scan status.

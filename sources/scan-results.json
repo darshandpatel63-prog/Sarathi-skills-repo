@@ -1,0 +1,744 @@
+{
+ "addyosmani/agent-skills": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 7,
+  "skills_scanned": 3,
+  "skills_total": 26
+ },
+ "affaan-m/ecc": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 3,
+  "skills_total": 1143
+ },
+ "agentskills/agentskills": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "ahmedkhaleel2004/gitdiagram": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 2,
+  "skills_total": 2
+ },
+ "ahujasid/ableton-mcp": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "ahujasid/blender-mcp": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "ahujasid/mcp-for-blender": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "android/skills": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 32,
+  "skills_scanned": 3,
+  "skills_total": 46
+ },
+ "anthropics/claude-plugins-official": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 30,
+  "skills_scanned": 3,
+  "skills_total": 62
+ },
+ "anthropics/knowledge-work-plugins": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 70,
+  "skills_scanned": 2,
+  "skills_total": 256
+ },
+ "anthropics/skills": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 25,
+  "skills_scanned": 3,
+  "skills_total": 20
+ },
+ "antvis/infographic": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 25,
+  "skills_scanned": 3,
+  "skills_total": 5
+ },
+ "apify/apify-mcp-server": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 70,
+  "skills_scanned": 3,
+  "skills_total": 3
+ },
+ "asymptote-labs/agent-beacon": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 11,
+  "skills_scanned": 3,
+  "skills_total": 17
+ },
+ "athevon/genjutsu": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 75,
+  "skills_scanned": 3,
+  "skills_total": 23
+ },
+ "blader/humanizer": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 53,
+  "skills_scanned": 2,
+  "skills_total": 2
+ },
+ "blender/blender": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "browser-use/video-use": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 1,
+  "skills_total": 2
+ },
+ "cloudai-x/threejs-skills": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 12,
+  "skills_scanned": 3,
+  "skills_total": 18
+ },
+ "coding-solo/godot-mcp": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "coreyhaines31/marketingskills": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 1,
+  "skills_total": 53
+ },
+ "davila7/claude-code-templates": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 100,
+  "skills_scanned": 3,
+  "skills_total": 934
+ },
+ "dembrandt/dembrandt": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "dembrandt/dembrandt-skills": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 3,
+  "skills_total": 89
+ },
+ "digitalsamba/claude-code-video-toolkit": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 39,
+  "skills_scanned": 3,
+  "skills_total": 17
+ },
+ "dmtrkovalenko/fframes": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "docker/skills": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 22,
+  "skills_scanned": 3,
+  "skills_total": 11
+ },
+ "docling-project/docling": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 37,
+  "skills_scanned": 3,
+  "skills_total": 4
+ },
+ "elevenlabs/skills": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 100,
+  "skills_scanned": 3,
+  "skills_total": 14
+ },
+ "every-app/open-seo": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 3,
+  "skills_total": 42
+ },
+ "expo/skills": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 51,
+  "skills_scanned": 3,
+  "skills_total": 25
+ },
+ "flutter/skills": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 8,
+  "skills_scanned": 3,
+  "skills_total": 31
+ },
+ "gamedev-skills/awesome-gamedev-agent-skills": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 3,
+  "skills_total": 83
+ },
+ "garethmanning/claude-education-skills": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 3,
+  "skills_total": 503
+ },
+ "getsentry/skills": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 30,
+  "skills_scanned": 3,
+  "skills_total": 33
+ },
+ "github/awesome-copilot": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 100,
+  "skills_scanned": 3,
+  "skills_total": 506
+ },
+ "gl-transitions/gl-transitions": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 50,
+  "skills_scanned": 3,
+  "skills_total": 3
+ },
+ "google/fonts": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "googleworkspace/cli": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 3,
+  "skills_total": 95
+ },
+ "greensock/gsap-skills": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 3,
+  "skills_total": 8
+ },
+ "haidrrrry/claude-remotion-skill": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 56,
+  "skills_scanned": 1,
+  "skills_total": 1
+ },
+ "hashicorp/agent-skills": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 33,
+  "skills_scanned": 3,
+  "skills_total": 20
+ },
+ "hesreallyhim/awesome-claude-code": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "heygen-com/hyperframes": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 93,
+  "skills_scanned": 2,
+  "skills_total": 30
+ },
+ "huggingface/skills": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 83,
+  "skills_scanned": 3,
+  "skills_total": 28
+ },
+ "hugohe3/ppt-master": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "imbad0202/academic-research-skills": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "insane0777/awwwards-mcp": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "jackwener/opencli": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 8,
+  "skills_scanned": 2,
+  "skills_total": 7
+ },
+ "jfarcand/mirroir-mcp": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 10,
+  "skills_scanned": 2,
+  "skills_total": 2
+ },
+ "jgm/pandoc": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "jmcnamara/xlsxwriter": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "joeseesun/opus-video-prompts": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "johnheibel/claudeanimationbase": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "k-dense-ai/scientific-agent-skills": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "langbot-app/langbot": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 15,
+  "skills_scanned": 3,
+  "skills_total": 13
+ },
+ "langchain-ai/langchain-skills": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 33,
+  "skills_scanned": 3,
+  "skills_total": 31
+ },
+ "latent-spaces/brag": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 22,
+  "skills_scanned": 1,
+  "skills_total": 2
+ },
+ "lemomo-ai/lemo-opuscar": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 31,
+  "skills_scanned": 2,
+  "skills_total": 2
+ },
+ "librosa/librosa": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "lottiefiles/motion-design-skill": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 30,
+  "skills_scanned": 1,
+  "skills_total": 1
+ },
+ "lovell/sharp": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "lucasluchetta/geomeshy": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "m-bain/whisperx": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "manimcommunity/manim": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "mermaid-js/mermaid": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 7,
+  "skills_scanned": 3,
+  "skills_total": 6
+ },
+ "microsoft/markitdown": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "microsoft/playwright-cli": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 95,
+  "skills_scanned": 2,
+  "skills_total": 2
+ },
+ "mikechambers/adb-mcp": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "mksglu/context-mode": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 3,
+  "skills_total": 13
+ },
+ "modelcontextprotocol/servers": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 67,
+  "skills_scanned": 3,
+  "skills_total": 11
+ },
+ "mrdoob/three.js": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "nateherkai/scroll-craft": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "neondatabase/agent-skills": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 93,
+  "skills_scanned": 3,
+  "skills_total": 30
+ },
+ "nvidia/skillspector": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 60,
+  "skills_scanned": 3,
+  "skills_total": 34
+ },
+ "obra/superpowers": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 52,
+  "skills_scanned": 3,
+  "skills_total": 15
+ },
+ "open-gsd/gsd-core": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 3,
+  "skills_total": 148
+ },
+ "openai/plugins": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 34,
+  "skills_scanned": 3,
+  "skills_total": 571
+ },
+ "panniantong/agent-reach": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 1,
+  "skills_total": 1
+ },
+ "parthjadhav/app-store-screenshots": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "patch-gg/pixelfx": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 29,
+  "skills_scanned": 1,
+  "skills_total": 1
+ },
+ "petergyang/no-ai-slop": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 1,
+  "skills_total": 1
+ },
+ "pmndrs/react-postprocessing": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "pmndrs/react-three-rapier": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "posit-dev/skills": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 40,
+  "skills_scanned": 3,
+  "skills_total": 31
+ },
+ "py-pdf/pypdf": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "python-openxml/python-docx": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "quarto-dev/quarto-cli": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 14,
+  "skills_scanned": 2,
+  "skills_total": 9
+ },
+ "remotion-dev/skills": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 12,
+  "skills_scanned": 2,
+  "skills_total": 14
+ },
+ "responsively-org/responsively-app": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "semgrep/skills": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 100,
+  "skills_scanned": 2,
+  "skills_total": 3
+ },
+ "slidevjs/slidev": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 57,
+  "skills_scanned": 1,
+  "skills_total": 1
+ },
+ "stripe/ai": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 37,
+  "skills_scanned": 3,
+  "skills_total": 77
+ },
+ "supabase/agent-skills": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 64,
+  "skills_scanned": 2,
+  "skills_total": 2
+ },
+ "systran/faster-whisper": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "thedotmack/claude-mem": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 35,
+  "skills_scanned": 2,
+  "skills_total": 60
+ },
+ "tomyud1/godot-mcp": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "trailofbits/skills": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 87,
+  "skills_scanned": 3,
+  "skills_total": 100
+ },
+ "uisato/ableton-mcp-extended": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 0,
+  "skills_scanned": 1,
+  "skills_total": 1
+ },
+ "unity-technologies/skills": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 0,
+  "skills_scanned": 2,
+  "skills_total": 39
+ },
+ "vercel-labs/agent-skills": {
+  "date": "2026-12-26",
+  "result": "DO_NOT_INSTALL",
+  "score": 59,
+  "skills_scanned": 3,
+  "skills_total": 9
+ },
+ "vercel-labs/skills": {
+  "date": "2026-12-26",
+  "result": "CAUTION",
+  "score": 22,
+  "skills_scanned": 3,
+  "skills_total": 5
+ },
+ "vincentwei1021/video-shotcraft": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "voltagent/awesome-agent-skills": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ },
+ "wshobson/agents": {
+  "date": "2026-12-26",
+  "result": "SAFE",
+  "score": 10,
+  "skills_scanned": 3,
+  "skills_total": 186
+ },
+ "yihui-dev/awesome-opus5-5-videos": {
+  "date": "2026-12-26",
+  "result": "NOT SCANNED",
+  "score": null,
+  "skills_scanned": 0,
+  "skills_total": 0
+ }
+}

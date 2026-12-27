@@ -31,9 +31,9 @@ Goal, audience, size or duration, brand assets and intended use (personal or com
 - Record author and URL.
 - Note attribution text.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/google/fonts (last scan: NOT SCANNED)
+- https://github.com/gl-transitions/gl-transitions (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/gl-transitions/gl-transitions at commit `938f483816ad`
-- https://github.com/google/fonts at commit `d50d12f162ef`
-
+More repositories and templates: the "Images and graphics" section (sections/images-and-graphics/README.md in the Sarathi repository).

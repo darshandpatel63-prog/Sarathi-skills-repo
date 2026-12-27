@@ -2,6 +2,10 @@
 
 A portable library of AI-agent skills for developers, creators, students, researchers, educators and general users.
 
+## Browse by section
+
+[All sections](sections/README.md): images, video, audio, design, documents, development, mobile, games, cloud, security, AI agents, writing and business.
+
 **Start:** give your agent this repository and say "Read START_HERE.md and follow it."
 
 - [Start here and permission modes](START_HERE.md)
@@ -11,12 +15,9 @@ A portable library of AI-agent skills for developers, creators, students, resear
 - [File formats](docs/file-format-matrix.md)
 - [Languages](skills/programming-languages/references/languages.md)
 - [External repositories with descriptions](SOURCES.md)
-- [Creative toolkit: templates, effects, sound, tools](docs/creative-toolkit.md)
 - [Using with any AI](docs/using-with-any-ai.md)
 - [Motion graphics](skills/motion-graphics/SKILL.md)
 - [AI security handover](HANDOVER.md)
-- [Scan status of local skills](docs/local-skill-scan.md)
-- [Project guide repositories and scan status](docs/guide-repos.md)
 - [Getting started](docs/getting-started.md)
 - [License](LICENSE.md), [Notice](NOTICE), [Privacy](PRIVACY.md), [Terms](TERMS.md), [Security](SECURITY.md)
 
@@ -30,6 +31,7 @@ Claude apps: upload one skill folder as a ZIP in the skill settings.
 ## Maintain
 ```
 python scripts/validate_skills.py
+python scripts/build_sections.py
 python scripts/build_catalog.py
 python scripts/check_links.py
 python scripts/check_external_links.py

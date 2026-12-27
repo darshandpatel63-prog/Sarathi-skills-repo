@@ -31,9 +31,9 @@ Error, steps, code. Ask only for what is missing.
 - Name the root cause.
 - Add a failing-then-passing test.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/anthropics/skills/tree/main/skills/webapp-testing (last scan: CAUTION)
+- https://github.com/obra/superpowers (last scan: DO_NOT_INSTALL)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/obra/superpowers at commit `522986dabe61`
-- https://github.com/anthropics/skills/tree/main/skills/webapp-testing
-
+More repositories and templates: the "Software development" section (sections/software-and-web-development/README.md in the Sarathi repository).

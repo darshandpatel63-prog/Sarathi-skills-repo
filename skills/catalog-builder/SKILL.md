@@ -21,7 +21,7 @@ Library root. Ask only for what is missing.
 - If a tool is missing or a file is unsupported or damaged, say so. Never claim work that did not run.
 
 ## Safety
-- Edit skills, not generated files.
+- Make changes in the source skill folders; the generated files are rebuilt from them.
 - Follow the user's permission mode. High-risk actions (delete, pay, upload private data, publish, run unreviewed code) always need a fresh yes.
 
 ## Expert bar (must meet, or say which item was not met)
@@ -29,8 +29,8 @@ Library root. Ask only for what is missing.
 - No broken links.
 - Regenerate, never hand edit.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/agentskills/agentskills (last scan: NOT SCANNED)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/agentskills/agentskills at commit `83021e2be457`
-
+More repositories and templates: the "AI agents and skill management" section (sections/ai-agents-and-skills/README.md in the Sarathi repository).

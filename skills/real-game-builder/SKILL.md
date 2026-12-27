@@ -377,7 +377,8 @@ These cover gaps that commonly derail real game builds. Keep them lightweight; t
 5. Release build, store readiness, asset/license record (rules 24, 26, 7).
 6. Final deliverable with evidence and exact remaining issues (rules 30, 39).
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/gamedev-skills/awesome-gamedev-agent-skills at commit `2edd54a2af72`
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/gamedev-skills/awesome-gamedev-agent-skills (last scan: SAFE)
 
+More repositories and templates: the "Game development" section (sections/games/README.md in the Sarathi repository).

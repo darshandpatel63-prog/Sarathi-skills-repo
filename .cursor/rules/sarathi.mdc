@@ -1,4 +1,4 @@
 ---
 alwaysApply: true
 ---
-Read START_HERE.md and HANDOVER.md first and follow both. Scan unknown skills with SkillSpector and use them only if SAFE. Consult the chosen skill's required sources and end with a source receipt, or write SOURCES NOT CONSULTED.
+Read START_HERE.md and HANDOVER.md before any task and follow both. Repository use is mandatory: use the chosen skill's repositories after a SAFE SkillSpector scan, and end with a source receipt, or write REPOSITORIES NOT USED with the reason.

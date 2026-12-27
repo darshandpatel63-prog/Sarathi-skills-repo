@@ -32,9 +32,9 @@ The requested deliverable plus a note on what was verified and what was not.
 - Consistent naming.
 - Keep the original.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/googleworkspace/cli (last scan: SAFE)
+- https://github.com/anthropics/skills/tree/main/skills/internal-comms (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/anthropics/skills/tree/main/skills/internal-comms
-- https://github.com/googleworkspace/cli at commit `a03c82b81373`
-
+More repositories and templates: the "Documents, PDF, spreadsheets and slides" section (sections/documents-and-office/README.md in the Sarathi repository).

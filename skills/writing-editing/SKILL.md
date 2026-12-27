@@ -30,8 +30,8 @@ Topic or draft, audience. Ask only for what is missing.
 - Cut filler.
 - Verify names, numbers and quotes.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring
-
+More repositories and templates: the "Writing, study and research" section (sections/writing-learning-research/README.md in the Sarathi repository).

@@ -31,9 +31,9 @@ Model, units, target. Ask only for what is missing.
 - Check manifold geometry and normals.
 - Report polygon count.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/cloudai-x/threejs-skills (last scan: SAFE)
+- https://github.com/blender/blender (last scan: NOT SCANNED)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/cloudai-x/threejs-skills at commit `9dd1234d3a3b`
-- https://github.com/blender/blender at commit `322b32c6356a`
-
+More repositories and templates: the "Images and graphics" section (sections/images-and-graphics/README.md in the Sarathi repository).

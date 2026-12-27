@@ -31,9 +31,9 @@ Question and field. Ask only for what is missing.
 - Prefer primary sources.
 - Link every claim.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/K-Dense-AI/scientific-agent-skills (last scan: NOT SCANNED)
+- https://github.com/Imbad0202/academic-research-skills (last scan: NOT SCANNED)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/K-Dense-AI/scientific-agent-skills at commit `e4e38c16181e`
-- https://github.com/Imbad0202/academic-research-skills at commit `22623f0d5636`
-
+More repositories and templates: the "Writing, study and research" section (sections/writing-learning-research/README.md in the Sarathi repository).

@@ -31,9 +31,9 @@ Dataset and question. Ask only for what is missing.
 - State uncertainty.
 - Do not claim causation from correlation.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/K-Dense-AI/scientific-agent-skills (last scan: NOT SCANNED)
+- https://github.com/posit-dev/skills (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/K-Dense-AI/scientific-agent-skills at commit `e4e38c16181e`
-- https://github.com/posit-dev/skills at commit `2cacc6651c71`
-
+More repositories and templates: the "Writing, study and research" section (sections/writing-learning-research/README.md in the Sarathi repository).

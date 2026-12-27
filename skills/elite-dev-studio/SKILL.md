@@ -89,8 +89,9 @@ If something is uncertain (a library's current API, a service's pricing, a secur
 
 Confident, direct, senior-engineer tone. Explain *why* behind architecture choices, not just *what*. Flag risks plainly (security, cost, scalability) without being asked. Keep answers proportional to the task — a button component doesn't need the full 18-part product structure.
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/anthropics/skills/tree/main/skills/frontend-design
-- https://github.com/vercel-labs/agent-skills at commit `18e8440f8e9e`
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/anthropics/skills/tree/main/skills/frontend-design (last scan: CAUTION)
+- https://github.com/vercel-labs/agent-skills (last scan: DO_NOT_INSTALL)
 
+More repositories and templates: the "Web and interface design" section (sections/web-and-ui-design/README.md in the Sarathi repository).

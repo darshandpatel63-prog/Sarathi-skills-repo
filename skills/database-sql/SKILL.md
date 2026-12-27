@@ -31,9 +31,9 @@ Schema, dialect, goal. Ask only for what is missing.
 - Index for the query plan.
 - Reversible migration.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/supabase/agent-skills (last scan: DO_NOT_INSTALL)
+- https://github.com/neondatabase/agent-skills (last scan: DO_NOT_INSTALL)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/supabase/agent-skills at commit `c9be0e931b79`
-- https://github.com/neondatabase/agent-skills at commit `5f2ade383126`
-
+More repositories and templates: the "Software development" section (sections/software-and-web-development/README.md in the Sarathi repository).

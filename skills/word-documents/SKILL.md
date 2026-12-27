@@ -31,9 +31,9 @@ Document or requirements. Ask only for what is missing.
 - Tables need header rows.
 - No empty-paragraph spacing.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/python-openxml/python-docx (last scan: NOT SCANNED)
+- https://github.com/anthropics/skills/tree/main/skills/docx (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/anthropics/skills/tree/main/skills/docx
-- https://github.com/python-openxml/python-docx at commit `e45454602b53`
-
+More repositories and templates: the "Documents, PDF, spreadsheets and slides" section (sections/documents-and-office/README.md in the Sarathi repository).

@@ -31,9 +31,9 @@ Clips, order, aspect ratio. Ask only for what is missing.
 - Comfortable reading speed.
 - Captions clear of platform interface areas.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/m-bain/whisperX (last scan: NOT SCANNED)
+- https://github.com/digitalsamba/claude-code-video-toolkit (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/digitalsamba/claude-code-video-toolkit at commit `8395c26aedc4`
-- https://github.com/m-bain/whisperX at commit `46a4714dd56f`
-
+More repositories and templates: the "Video and motion graphics" section (sections/video-and-motion/README.md in the Sarathi repository).

@@ -22,3 +22,9 @@ Or in a virtual environment: `pip install "git+https://github.com/NVIDIA/SkillSp
 
 ## Limits
 The default scan is static (--no-llm): no data goes to a model. It can report false positives and can miss threats. SAFE is not a guarantee.
+
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/NVIDIA/SkillSpector (last scan: DO_NOT_INSTALL)
+
+More repositories and templates: the "Security and code review" section (sections/security/README.md in the Sarathi repository).

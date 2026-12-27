@@ -33,9 +33,9 @@ The requested deliverable plus a note on what was verified and what was not.
 - Loop and cost limits.
 - Evaluation including injection cases.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/anthropics/skills/tree/main/skills/mcp-builder (last scan: CAUTION)
+- https://github.com/langchain-ai/langchain-skills (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/anthropics/skills/tree/main/skills/mcp-builder
-- https://github.com/langchain-ai/langchain-skills at commit `87f84f40e7d7`
-
+More repositories and templates: the "AI agents and skill management" section (sections/ai-agents-and-skills/README.md in the Sarathi repository).

@@ -32,9 +32,9 @@ Project and environment. Ask only for what is missing.
 - Least privilege.
 - Health check and rollback command.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/hashicorp/agent-skills (last scan: CAUTION)
+- https://github.com/docker/skills (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/hashicorp/agent-skills at commit `5e30fa5c867b`
-- https://github.com/docker/skills at commit `80c327c9d230`
-
+More repositories and templates: the "Cloud, DevOps and company platforms" section (sections/cloud-and-devops/README.md in the Sarathi repository).

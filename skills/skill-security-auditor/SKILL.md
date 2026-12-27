@@ -30,9 +30,9 @@ Skill folder. Ask only for what is missing.
 - Check install hooks.
 - Report severity with file and line.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/trailofbits/skills (last scan: DO_NOT_INSTALL)
+- https://github.com/semgrep/skills (last scan: DO_NOT_INSTALL)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/trailofbits/skills at commit `c8b882174a4a`
-- https://github.com/semgrep/skills at commit `68177b8830f9`
-
+More repositories and templates: the "Security and code review" section (sections/security/README.md in the Sarathi repository).

@@ -55,10 +55,10 @@ ffmpeg -y -i a.mp4 -af loudnorm=I=-16:TP=-1.5:LRA=11 -c:v copy out.mp4
 - Music well below voice.
 - Export at the platform size.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/browser-use/video-use (last scan: SAFE)
+- https://github.com/remotion-dev/skills (last scan: SAFE)
+- https://github.com/heygen-com/hyperframes (last scan: DO_NOT_INSTALL)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/browser-use/video-use at commit `43cfc5668335`
-- https://github.com/remotion-dev/skills at commit `2d814248b820`
-- https://github.com/heygen-com/hyperframes at commit `dd41524422f2`
-
+More repositories and templates: the "Video and motion graphics" section (sections/video-and-motion/README.md in the Sarathi repository).

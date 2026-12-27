@@ -32,8 +32,8 @@ See [the language reference](references/languages.md) for toolchains and status.
 - Use the language idioms and current stable version from official docs.
 - Compile or run the sample.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/github/awesome-copilot (last scan: DO_NOT_INSTALL)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/github/awesome-copilot at commit `72b50b3a8e37`
-
+More repositories and templates: the "Software development" section (sections/software-and-web-development/README.md in the Sarathi repository).

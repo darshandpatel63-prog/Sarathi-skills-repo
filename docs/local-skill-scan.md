@@ -1,6 +1,6 @@
 # Scan of skills in this repository
 
-SkillSpector v2.14.0, static (--no-llm), 2026-12-26. Results change when files change.
+SkillSpector v2.14.0, static (--no-llm), 2026-12-27. Results change when files change.
 
 | Skill | Result | Score |
 |---|---|---|
@@ -10,7 +10,7 @@ SkillSpector v2.14.0, static (--no-llm), 2026-12-26. Results change when files c
 | archives | SAFE | 0 |
 | audio-podcast | SAFE | 7 |
 | business-productivity | SAFE | 0 |
-| catalog-builder | CAUTION | 21 |
+| catalog-builder | SAFE | 0 |
 | code-guardian | DO_NOT_INSTALL | 100 |
 | code-review-security | SAFE | 0 |
 | creative-assets | SAFE | 0 |
@@ -35,7 +35,7 @@ SkillSpector v2.14.0, static (--no-llm), 2026-12-26. Results change when files c
 | real-game-builder | SAFE | 0 |
 | research-assistant | SAFE | 0 |
 | safe-skill-gate | SAFE | 16 |
-| sarathi | CAUTION | 42 |
+| sarathi | CAUTION | 35 |
 | scientific-engineering | SAFE | 0 |
 | skill-builder | SAFE | 0 |
 | skill-compatibility-adapter | SAFE | 0 |

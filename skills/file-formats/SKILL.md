@@ -35,9 +35,9 @@ See [the capability matrix](references/format-matrix.md) before promising suppor
 - Reopen the output.
 - List what was lost.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/microsoft/markitdown (last scan: NOT SCANNED)
+- https://github.com/docling-project/docling (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/microsoft/markitdown at commit `3ad018d01cdd`
-- https://github.com/docling-project/docling at commit `97a0c7a8d44d`
-
+More repositories and templates: the "Documents, PDF, spreadsheets and slides" section (sections/documents-and-office/README.md in the Sarathi repository).

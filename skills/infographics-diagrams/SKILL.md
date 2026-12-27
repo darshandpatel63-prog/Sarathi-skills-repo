@@ -31,9 +31,9 @@ Goal, audience, size or duration, brand assets and intended use (personal or com
 - Axes from zero for bars.
 - Source line included.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/mermaid-js/mermaid (last scan: SAFE)
+- https://github.com/antvis/Infographic (last scan: CAUTION)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/antvis/Infographic at commit `5e456896e2c9`
-- https://github.com/mermaid-js/mermaid at commit `ef22d26f0e00`
-
+More repositories and templates: the "Images and graphics" section (sections/images-and-graphics/README.md in the Sarathi repository).

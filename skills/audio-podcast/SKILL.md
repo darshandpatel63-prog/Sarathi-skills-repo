@@ -32,9 +32,9 @@ Audio or script. Ask only for what is missing.
 - Trim long silences.
 - Include a transcript.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/SYSTRAN/faster-whisper (last scan: NOT SCANNED)
+- https://github.com/elevenlabs/skills (last scan: DO_NOT_INSTALL)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/elevenlabs/skills at commit `0b96c4747da2`
-- https://github.com/SYSTRAN/faster-whisper at commit `619594221564`
-
+More repositories and templates: the "Audio and sound effects" section (sections/audio-and-sound/README.md in the Sarathi repository).

@@ -34,11 +34,11 @@ title (text, sub), lower_third (text, sub), kinetic (text), bars (text, data), c
 - Consistent palette.
 - Sound on key hits only.
 
+## Repositories for this skill (mandatory)
+Use at least one of these for a better result. Scan first with SkillSpector and use only SAFE content. End with a source receipt, or write `REPOSITORIES NOT USED` and why.
+- https://github.com/remotion-dev/skills (last scan: SAFE)
+- https://github.com/greensock/gsap-skills (last scan: SAFE)
+- https://github.com/LottieFiles/motion-design-skill (last scan: CAUTION)
+- https://github.com/heygen-com/hyperframes (last scan: DO_NOT_INSTALL)
 
-## Required sources (mandatory, not optional)
-Before producing the answer, read the first source below and apply what fits. Read only; installing or running anything needs permission. If you cannot open it, start the answer with `SOURCES NOT CONSULTED` and the reason. End with a source receipt: link, file read, what you applied. Never list a source you did not open.
-- https://github.com/heygen-com/hyperframes at commit `dd41524422f2`
-- https://github.com/remotion-dev/skills at commit `2d814248b820`
-- https://github.com/greensock/gsap-skills at commit `aed9cfd32777`
-- https://github.com/LottieFiles/motion-design-skill at commit `d77a9fc8cb37`
-
+More repositories and templates: the "Video and motion graphics" section (sections/video-and-motion/README.md in the Sarathi repository).
